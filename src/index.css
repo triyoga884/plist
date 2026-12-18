@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   3-Layer Design Token Architecture (Primitive -> Semantic -> Component)
+   Inspired by Blue Archive SCHALE Tactical UI + ui-ux-pro-max standards
+   ========================================================================== */
+
+:root {
+  /* Layer 1: Primitive Tokens */
+  --ba-white: #ffffff;
+  --ba-ice-50: #f4f8fc;
+  --ba-ice-100: #e8f1fa;
+  --ba-ice-200: #d5e4f3;
+  --ba-slate-300: #b8c9dd;
+  --ba-slate-500: #5c718f;
+  --ba-navy-700: #2e4361;
+  --ba-navy-800: #23354f;
+  --ba-navy-900: #17253a;
+
+  --ba-cyan-400: #38bdf8;
+  --ba-cyan-500: #128afa;
+  --ba-sky-400: #4cc3ff;
+  --ba-sky-500: #1ba9f5;
+  --ba-teal-800: #1d4e63;
+
+  --ba-gold-400: #facc15;
+  --ba-gold-500: #f5b82e;
+  --ba-gold-600: #d99b00;
+
+  --ba-pink-400: #f472b6;
+  --ba-pink-500: #ec4899;
+
+  --ba-red-700: #a70c19;
+  --ba-amber-600: #bf8800;
+  --ba-blue-700: #216f9c;
+  --ba-purple-700: #9431a5;
+
+  --ba-striker-red: #d9433b;
+  --ba-special-blue: #1f78d1;
+
+  /* Layer 2: Semantic Tokens */
+  --surface-canvas: var(--ba-ice-50);
+  --surface-card: var(--ba-white);
+  --surface-subtle: var(--ba-ice-100);
+  --surface-navy: var(--ba-navy-700);
+  --surface-navy-deep: var(--ba-navy-800);
+
+  --border-default: var(--ba-ice-200);
+  --border-strong: var(--ba-slate-300);
+
+  --text-primary: var(--ba-navy-900);
+  --text-secondary: var(--ba-slate-500);
+  --text-inverse: var(--ba-white);
+
+  --brand-cyan: var(--ba-cyan-500);
+  --brand-sky: var(--ba-sky-500);
+
+  --type-explosive: var(--ba-red-700);
+  --type-piercing: var(--ba-amber-600);
+  --type-mystic: var(--ba-blue-700);
+  --type-sonic: var(--ba-purple-700);
+
+  /* Layer 3: Component Tokens */
+  --ingame-tab-active-bg: #eef5fc;
+  --ingame-tab-inactive-bg: #2a3e5c;
+  --ingame-action-sky-from: #7fd4ff;
+  --ingame-action-sky-to: #47b5f7;
+  --ingame-xp-bar: var(--ba-gold-400);
+  --ingame-panel-shadow: 0 14px 36px -10px rgba(23, 37, 58, 0.28);
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Dark Theme Semantic & Component Overrides (WCAG AA >= 4.5:1 Contrast) */
+html.dark {
+  color-scheme: dark;
+
+  --surface-canvas: #0f172a;
+  --surface-card: #162235;
+  --surface-subtle: #1e2e47;
+  --surface-navy: #243856;
+  --surface-navy-deep: #0b1220;
+
+  --border-default: #2a3d5a;
+  --border-strong: #3b5377;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #9fb3cc;
+  --text-inverse: #ffffff;
+
+  --brand-cyan: #38bdf8;
+  --brand-sky: #0ea5e9;
+
+  --ingame-tab-active-bg: #162235;
+  --ingame-tab-inactive-bg: #0b1322;
+  --ingame-panel-shadow: 0 18px 42px -12px rgba(0, 0, 0, 0.65);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--brand-cyan);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* SCHALE Signature Backgrounds & Geometric Shapes */
+.schale-grid-bg {
+  background-color: var(--surface-canvas);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(46, 67, 97, 0.085) 1px, transparent 0),
+    linear-gradient(180deg, rgba(18, 138, 250, 0.04) 0%, rgba(244, 248, 252, 0) 280px);
+  background-size: 20px 20px, 100% 100%;
+}
+
+html.dark .schale-grid-bg {
+  background-color: var(--surface-canvas);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.12) 1px, transparent 0),
+    linear-gradient(180deg, rgba(56, 189, 248, 0.08) 0%, rgba(15, 23, 42, 0) 300px);
+  background-size: 20px 20px, 100% 100%;
+}
+
+.ba-stage-backdrop {
+  background:
+    radial-gradient(circle at 28% 35%, rgba(162, 217, 255, 0.42), transparent 52%),
+    radial-gradient(circle at 75% 22%, rgba(255, 232, 189, 0.35), transparent 46%),
+    linear-gradient(160deg, #8aa5c2 0%, #6f86a3 38%, #8f847c 72%, #59697d 100%);
+}
+
+html.dark .ba-stage-backdrop {
+  background:
+    radial-gradient(circle at 28% 35%, rgba(56, 189, 248, 0.18), transparent 52%),
+    radial-gradient(circle at 75% 22%, rgba(99, 102, 241, 0.15), transparent 48%),
+    linear-gradient(160deg, #0b1322 0%, #132038 45%, #18263d 75%, #0c1424 100%);
+}
+
+.ba-hex {
+  clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+}
+
+.ba-action-sky {
+  background: linear-gradient(180deg, var(--ingame-action-sky-from) 0%, var(--ingame-action-sky-to) 100%);
+}
+
+.ba-action-sky:hover {
+  background: linear-gradient(180deg, #91dcff 0%, #2ea8f5 100%);
+}
+
+.ba-max-text {
+  color: #facc15;
+  text-shadow:
+    -1px -1px 0 #1b2b44,
+    1px -1px 0 #1b2b44,
+    -1px 1px 0 #1b2b44,
+    1px 1px 0 #1b2b44,
+    0 2px 3px rgba(27, 43, 68, 0.35);
+}

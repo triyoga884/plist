@@ -1,0 +1,45 @@
+import { senseiProfile } from '../data/profile';
+import { students } from '../data/students';
+import { useStudentFilters } from '../hooks/useStudentFilters';
+import { FilterBar } from '../components/roster/FilterBar';
+import { RosterGrid } from '../components/roster/RosterGrid';
+import { SenseiHeader } from '../components/roster/SenseiHeader';
+
+export function RosterPage() {
+  const {
+    filters,
+    filteredStudents,
+    activeFilterCount,
+    setSearch,
+    toggleMultiValue,
+    toggleUeOnly,
+    setSortBy,
+    toggleSortDir,
+    resetFilters,
+  } = useStudentFilters(students);
+
+  return (
+    <div className="schale-grid-bg min-h-screen">
+      <SenseiHeader
+        profile={senseiProfile}
+        totalCount={students.length}
+        filteredCount={filteredStudents.length}
+      />
+
+      <main className="mx-auto max-w-7xl space-y-5 px-4 py-5 sm:px-6">
+        <FilterBar
+          filters={filters}
+          activeFilterCount={activeFilterCount}
+          onSearchChange={setSearch}
+          onToggleMulti={toggleMultiValue}
+          onToggleUeOnly={toggleUeOnly}
+          onSortByChange={setSortBy}
+          onToggleSortDir={toggleSortDir}
+          onReset={resetFilters}
+        />
+
+        <RosterGrid students={filteredStudents} onResetFilters={resetFilters} />
+      </main>
+    </div>
+  );
+}

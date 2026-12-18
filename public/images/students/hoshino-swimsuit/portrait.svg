@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 840" fill="none">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="600" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF" />
+      <stop offset="50%" stop-color="#D6EEFF" />
+      <stop offset="100%" stop-color="#9ED4FB" />
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFA3C4" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="840" fill="url(#pbg)" />
+  <path d="M0 540 L600 410 L600 840 L0 840 Z" fill="#128AFA" opacity="0.1" />
+  <circle cx="300" cy="210" r="118" stroke="#FF7CA8" stroke-width="6" stroke-dasharray="16 10" opacity="0.85" />
+  <circle cx="300" cy="210" r="90" stroke="#00AEEF" stroke-width="3" opacity="0.7" />
+  <circle cx="300" cy="285" r="88" fill="url(#hair)" opacity="0.92" />
+  <path d="M175 680 C175 510 230 430 300 430 C370 430 425 510 425 680 Z" fill="#2B3E5A" opacity="0.9" />
+  <rect x="170" y="728" width="260" height="44" rx="8" fill="#FFFFFF" opacity="0.9" />
+  <text x="300" y="756" text-anchor="middle" fill="#1B2B44" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">PORTRAIT PLACEHOLDER</text>
+</svg>
