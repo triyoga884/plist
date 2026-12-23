@@ -98,6 +98,7 @@ export interface Student {
   name: string;
   variant?: string;
   pinned?: boolean;
+  isLimited?: boolean;
   school: SchoolName;
   club: string;
   weaponType: string;

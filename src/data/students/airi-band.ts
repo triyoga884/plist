@@ -5,6 +5,7 @@ export const airiBand: Student = {
   name: 'Airi',
   variant: 'Band',
   pinned: true,
+  isLimited: false,
   school: 'Trinity',
   club: 'After-School Sweets Club',
   weaponType: 'SMG',

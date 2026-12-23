@@ -9,6 +9,7 @@ import {
   Pin,
   Shield,
   SlidersHorizontal,
+  Sparkles,
   Star,
   Sword,
 } from 'lucide-react';
@@ -65,11 +66,23 @@ export function CharacterStage({
           cleanView ? 'pointer-events-none opacity-0' : 'opacity-100'
         }`}
       >
-        {/* Pinned Badge */}
-        {student.pinned && (
-          <div className="inline-flex items-center gap-1 rounded-full bg-[var(--ba-navy-900)]/55 px-2.5 py-0.5 text-[11px] font-bold text-white backdrop-blur-xs">
-            <Pin className="h-3 w-3" aria-hidden="true" />
-            <span>Pinned</span>
+        {/* Pinned & Limited Badges */}
+        {(student.pinned || student.isLimited) && (
+          <div className="flex flex-wrap items-center gap-1.5">
+            {student.pinned && (
+              <div className="inline-flex items-center gap-1 rounded-full bg-[var(--ba-navy-900)]/55 px-2.5 py-0.5 text-[11px] font-bold text-white backdrop-blur-xs">
+                <Pin className="h-3 w-3" aria-hidden="true" />
+                <span>Pinned</span>
+              </div>
+            )}
+            {student.isLimited && (
+              <div className="ba-limited-badge inline-flex -skew-x-12 items-center gap-1 rounded-xs px-2.5 py-0.5 text-[11px] font-black tracking-wider text-white uppercase">
+                <span className="inline-flex skew-x-12 items-center gap-1">
+                  <Sparkles className="h-3 w-3" aria-hidden="true" />
+                  <span>Limited</span>
+                </span>
+              </div>
+            )}
           </div>
         )}
 

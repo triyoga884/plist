@@ -13,6 +13,7 @@ export function RosterPage() {
     setSearch,
     toggleMultiValue,
     toggleUeOnly,
+    toggleLimitedOnly,
     setSortBy,
     toggleSortDir,
     resetFilters,
@@ -33,6 +34,7 @@ export function RosterPage() {
           onSearchChange={setSearch}
           onToggleMulti={toggleMultiValue}
           onToggleUeOnly={toggleUeOnly}
+          onToggleLimitedOnly={toggleLimitedOnly}
           onSortByChange={setSortBy}
           onToggleSortDir={toggleSortDir}
           onReset={resetFilters}

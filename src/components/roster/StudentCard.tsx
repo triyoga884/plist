@@ -1,4 +1,4 @@
-import { Heart, Pin } from 'lucide-react';
+import { Heart, Pin, Sparkles } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import type { Student } from '../../types/student';
 import { StarDisplay } from '../common/StarDisplay';
@@ -25,10 +25,16 @@ export function StudentCard({ student }: StudentCardProps) {
     <Link
       to={`/student/${student.slug}`}
       state={{ fromSearch: location.search }}
-      className="group relative flex flex-col overflow-hidden rounded-xl border border-[var(--border-default)] bg-[var(--surface-card)] shadow-xs transition-all duration-150 hover:border-[var(--brand-cyan)] hover:shadow-lg"
+      className={`group relative flex flex-col overflow-hidden rounded-xl border border-[var(--border-default)] bg-[var(--surface-card)] shadow-xs transition-all duration-150 hover:border-[var(--brand-cyan)] hover:shadow-lg ${
+        student.isLimited ? 'ba-limited-card' : ''
+      }`}
     >
       {/* Portrait Area */}
-      <div className="relative aspect-[4/4.6] w-full overflow-hidden bg-[var(--surface-subtle)]">
+      <div
+        className={`relative aspect-[4/4.6] w-full overflow-hidden bg-[var(--surface-subtle)] ${
+          student.isLimited ? 'ba-limited-sheen' : ''
+        }`}
+      >
         <img
           src={student.assets.avatar}
           alt={`${student.name}${student.variant ? ` (${student.variant})` : ''}`}
@@ -50,6 +56,14 @@ export function StudentCard({ student }: StudentCardProps) {
           <span className="rounded bg-[var(--ba-navy-900)]/85 px-1.5 py-0.5 font-mono text-[11px] font-extrabold text-white backdrop-blur-xs">
             Lv.{student.level}
           </span>
+          {student.isLimited && (
+            <span className="ba-limited-badge inline-flex -skew-x-12 items-center gap-0.5 rounded-xs px-1.5 py-0.5 text-[9px] font-black tracking-wider text-white uppercase">
+              <span className="inline-flex skew-x-12 items-center gap-0.5">
+                <Sparkles className="h-2.5 w-2.5" aria-hidden="true" />
+                Limited
+              </span>
+            </span>
+          )}
         </div>
 
         {/* Top-right ATK / DEF Pips + Pinned */}

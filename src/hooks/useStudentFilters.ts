@@ -23,6 +23,7 @@ export interface RosterFilters {
   schools: SchoolName[];
   rarities: Array<1 | 2 | 3>;
   ueOnly: boolean;
+  limitedOnly: boolean;
   sortBy: SortField;
   sortDir: SortDirection;
 }
@@ -57,6 +58,7 @@ export function useStudentFilters(allStudents: Student[]) {
       schools: parseList<SchoolName>(searchParams.get('school')),
       rarities: parseNumberList<1 | 2 | 3>(searchParams.get('rarity')),
       ueOnly: searchParams.get('ue') === '1',
+      limitedOnly: searchParams.get('limited') === '1',
       sortBy: (searchParams.get('sort') as SortField) || 'default',
       sortDir: (searchParams.get('dir') as SortDirection) || 'desc',
     }),
@@ -81,6 +83,8 @@ export function useStudentFilters(allStudents: Student[]) {
 
   const setSearch = (value: string) => updateParam('q', value.trim() ? value : null);
   const toggleUeOnly = () => updateParam('ue', filters.ueOnly ? null : '1');
+  const toggleLimitedOnly = () =>
+    updateParam('limited', filters.limitedOnly ? null : '1');
   const setSortBy = (value: SortField) =>
     updateParam('sort', value === 'default' ? null : value);
   const toggleSortDir = () =>
@@ -97,7 +101,8 @@ export function useStudentFilters(allStudents: Student[]) {
     filters.positions.length +
     filters.schools.length +
     filters.rarities.length +
-    (filters.ueOnly ? 1 : 0);
+    (filters.ueOnly ? 1 : 0) +
+    (filters.limitedOnly ? 1 : 0);
 
   const filteredStudents = useMemo(() => {
     const query = filters.search.trim().toLowerCase();
@@ -140,6 +145,9 @@ export function useStudentFilters(allStudents: Student[]) {
       if (filters.ueOnly && !student.uniqueWeapon.unlocked) {
         return false;
       }
+      if (filters.limitedOnly && !student.isLimited) {
+        return false;
+      }
 
       return true;
     });
@@ -177,6 +185,7 @@ export function useStudentFilters(allStudents: Student[]) {
     setSearch,
     toggleMultiValue,
     toggleUeOnly,
+    toggleLimitedOnly,
     setSortBy,
     toggleSortDir,
     resetFilters,

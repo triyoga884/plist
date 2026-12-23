@@ -1,4 +1,4 @@
-import { ArrowDownUp, Filter, RotateCcw, Search, SlidersHorizontal } from 'lucide-react';
+import { ArrowDownUp, Filter, RotateCcw, Search, SlidersHorizontal, Sparkles } from 'lucide-react';
 import { useState } from 'react';
 import type {
   AttackType,
@@ -53,6 +53,7 @@ interface FilterBarProps {
   onSearchChange: (val: string) => void;
   onToggleMulti: (key: string, current: string[], item: string) => void;
   onToggleUeOnly: () => void;
+  onToggleLimitedOnly: () => void;
   onSortByChange: (val: SortField) => void;
   onToggleSortDir: () => void;
   onReset: () => void;
@@ -64,6 +65,7 @@ export function FilterBar({
   onSearchChange,
   onToggleMulti,
   onToggleUeOnly,
+  onToggleLimitedOnly,
   onSortByChange,
   onToggleSortDir,
   onReset,
@@ -300,6 +302,18 @@ export function FilterBar({
                   }`}
                 >
                   UE Unlocked
+                </button>
+                <button
+                  type="button"
+                  onClick={onToggleLimitedOnly}
+                  className={`inline-flex items-center gap-1 ${chipBase} ${
+                    filters.limitedOnly
+                      ? 'ba-limited-badge border-amber-400 text-white'
+                      : chipIdle
+                  }`}
+                >
+                  <Sparkles className="h-3 w-3" aria-hidden="true" />
+                  Limited
                 </button>
               </div>
             </div>

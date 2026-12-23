@@ -14,6 +14,7 @@ export interface RawStudentInput {
   name: string;
   variant?: string;
   pinned?: boolean;
+  isLimited?: boolean;
   school: SchoolName;
   club: string;
   weaponType: string;
@@ -69,6 +70,7 @@ export function buildStudent(input: RawStudentInput): Student {
     name: input.name,
     variant: input.variant,
     pinned: input.pinned ?? false,
+    isLimited: input.isLimited ?? false,
     school: input.school,
     club: input.club,
     weaponType: input.weaponType,
@@ -397,6 +399,7 @@ export const driveStudents: Student[] = [
     name: 'Ako',
     variant: 'Dress',
     pinned: true,
+    isLimited: true,
     school: 'Gehenna',
     club: 'Prefect Team',
     weaponType: 'HG',
@@ -525,6 +528,7 @@ export const driveStudents: Student[] = [
     slug: 'aris-armed',
     name: 'Aris',
     variant: 'Armed',
+    isLimited: true,
     school: 'Millennium',
     club: 'Game Development Department',
     weaponType: 'AR',
@@ -699,6 +703,7 @@ export const driveStudents: Student[] = [
     name: 'Aru',
     variant: 'New Year',
     pinned: true,
+    isLimited: true,
     school: 'Gehenna',
     club: 'Problem Solver 68',
     weaponType: 'SR',
@@ -828,6 +833,7 @@ export const driveStudents: Student[] = [
     slug: 'asuna-school',
     name: 'Asuna',
     variant: 'School',
+    isLimited: true,
     school: 'Millennium',
     club: 'C&C',
     weaponType: 'AR',
@@ -1084,6 +1090,7 @@ export const driveStudents: Student[] = [
     name: 'Azusa',
     variant: 'Swimsuit',
     pinned: true,
+    isLimited: true,
     school: 'Trinity',
     club: 'Make-Up Work Club',
     weaponType: 'AR',
