@@ -2,6 +2,7 @@ import type { Student } from '../../types/student';
 import { airiBand } from './airi-band';
 import { driveStudents } from './drive-roster';
 import { driveStudentsBatch2 } from './drive-roster-batch2';
+import { driveStudentsBatch3 } from './drive-roster-batch3';
 
 /**
  * Master static roster list (Zero API / Zero Database).
@@ -13,6 +14,7 @@ export const students: Student[] = [
   airiBand,
   ...driveStudents,
   ...driveStudentsBatch2,
+  ...driveStudentsBatch3,
 ];
 
 export function getStudentBySlug(slug: string): Student | undefined {
