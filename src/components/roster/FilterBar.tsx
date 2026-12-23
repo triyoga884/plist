@@ -28,6 +28,7 @@ const SCHOOLS: SchoolName[] = [
   'Arius',
   'SRT',
   'Highlander',
+  'Wildhunt',
   'ETC',
 ];
 

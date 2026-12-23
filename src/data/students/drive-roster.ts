@@ -9,7 +9,7 @@ import type {
   TerrainRank,
 } from '../../types/student';
 
-interface RawStudentInput {
+export interface RawStudentInput {
   slug: string;
   name: string;
   variant?: string;
@@ -60,7 +60,7 @@ interface RawStudentInput {
   };
 }
 
-function buildStudent(input: RawStudentInput): Student {
+export function buildStudent(input: RawStudentInput): Student {
   const gearBonus = (cat: string, tier: number) =>
     tier > 0 ? `${cat} Tier ${tier} bonus stats` : 'Unequipped';
 

@@ -1,0 +1,2180 @@
+[
+  {
+    "slug": "airi-band",
+    "name": "Airi",
+    "variant": "Band",
+    "pinned": true,
+    "school": "Trinity",
+    "club": "After-School Sweets Club",
+    "weaponType": "SMG",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Front",
+    "attackType": "Explosive",
+    "defenseType": "Special",
+    "baseRarity": 1,
+    "currentStars": 4,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 20,
+    "terrain": { "urban": "B", "outdoor": "S", "indoor": "D" },
+    "assets": {
+      "avatar": "/images/students/airi-band/avatar.png",
+      "portrait": "/images/students/airi-band/portrait.png"
+    },
+    "stats": {
+      "hp": 40283,
+      "atk": 5361,
+      "def": 121,
+      "healing": 5156,
+      "accuracy": 112,
+      "evasion": 1124,
+      "crit": 248,
+      "critDmg": 20000,
+      "stability": 1384,
+      "range": 450,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": {
+        "name": "Keyboard Solo of Mint",
+        "level": 5,
+        "maxLevel": 5,
+        "cost": 3,
+        "description": "Increases own Attack Speed by 52.8% and Explosive Effectiveness by 49.4% for 35s. Grants 1 stack of Sugar Rush (up to 3 stacks)."
+      },
+      "basic": {
+        "name": "Sweet Rhythm",
+        "level": 7,
+        "maxLevel": 10,
+        "description": "Every 30s, deals 312% of ATK as DMG to 1 enemy and increases own CRIT by 21.4% for 20s."
+      },
+      "enhanced": {
+        "name": "Mint Choco Harmony",
+        "level": 7,
+        "maxLevel": 10,
+        "description": "Increases ATK by 21.8% and boosts Attack Speed slightly during Sugar Rush."
+      },
+      "sub": {
+        "name": "Encore Performance",
+        "level": 7,
+        "maxLevel": 10,
+        "description": "When firing Normal Attacks while Sugar Rush is active, deals additional 46.5% of ATK as Explosive DMG."
+      }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 8, "level": 60, "bonusSummary": "ATK +40%, CRIT DMG +1800" },
+      { "slot": 2, "category": "Hairpin", "tier": 4, "level": 40, "bonusSummary": "Max HP +2800, CC RES +18%" },
+      { "slot": 3, "category": "Charm", "tier": 8, "level": 60, "bonusSummary": "CRIT RES +360, CC RES +38%" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": false,
+      "name": "Fresh Mint",
+      "stars": 1,
+      "level": 1,
+      "maxLevel": 30,
+      "ue2Effect": "Unlocks Enhanced Skill+ at Unique Weapon ★2.",
+      "ue3Terrain": "Outdoor",
+      "ue3TerrainRank": "SS"
+    },
+    "profile": {
+      "fullName": "Kurimura Airi",
+      "age": "15",
+      "birthday": "January 30",
+      "height": "160 cm",
+      "hobbies": "Eating mint chocolate ice cream, playing keyboard",
+      "cv": "Natsumi Sugimura",
+      "illustrator": "mimo",
+      "quote": "I'm a little nervous performing on stage, Sensei... but with everyone in Sugar Rush, I'll give it my best!",
+      "bio": "A kind and gentle member of Trinity General School’s After-School Sweets Club, stepping onto the live stage as the keyboardist of the band \"Sugar Rush\" in her oversized denim jacket."
+    }
+  },
+  {
+    "slug": "akane",
+    "name": "Akane",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "C&C",
+    "weaponType": "HG",
+    "squad": "Striker",
+    "role": "Support",
+    "position": "Middle",
+    "attackType": "Piercing",
+    "defenseType": "Light",
+    "baseRarity": 2,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 30,
+    "terrain": { "urban": "A", "outdoor": "A", "indoor": "B" },
+    "assets": {
+      "avatar": "/images/students/akane/avatar.png",
+      "portrait": "/images/students/akane/portrait.png"
+    },
+    "stats": {
+      "hp": 55456,
+      "atk": 2677,
+      "def": 107,
+      "healing": 8068,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Graceful Penetration", "level": 5, "maxLevel": 5, "cost": 2, "description": "Deals Piercing DMG to 1 enemy and decreases their DEF for 30s." },
+      "basic": { "name": "Elegant Suppression", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Piercing DMG to 1 enemy." },
+      "enhanced": { "name": "Swift Execution", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases Movement Speed and survivability." },
+      "sub": { "name": "Precision Support", "level": 10, "maxLevel": 10, "description": "Chance to deal additional DMG when attacking." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 9, "level": 65, "bonusSummary": "Shoes Tier 9 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 9, "level": 65, "bonusSummary": "Hairpin Tier 9 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 9, "level": 65, "bonusSummary": "Necklace Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Silent Solution",
+      "stars": 4,
+      "level": 50,
+      "maxLevel": 60,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Murokasa Akane",
+      "age": "16",
+      "birthday": "April 1",
+      "height": "164 cm",
+      "hobbies": "Cleaning, cooking, explosives handling",
+      "cv": "Yumi Hara",
+      "illustrator": "Mx2j",
+      "quote": "Leave the cleanup to me, Master.",
+      "bio": "A calm and polite maid of Millennium’s C&C squad specializing in rapid defense-shredding tactical support."
+    }
+  },
+  {
+    "slug": "akane-bunny",
+    "name": "Akane",
+    "variant": "Bunny",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "C&C",
+    "weaponType": "HG",
+    "squad": "Special",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Mystic",
+    "defenseType": "Heavy",
+    "baseRarity": 3,
+    "currentStars": 3,
+    "level": 1,
+    "maxLevel": 90,
+    "bondRank": 20,
+    "terrain": { "urban": "B", "outdoor": "D", "indoor": "S" },
+    "assets": {
+      "avatar": "/images/students/akane-bunny/avatar.png",
+      "portrait": "/images/students/akane-bunny/portrait.png"
+    },
+    "stats": {
+      "hp": 3472,
+      "atk": 489,
+      "def": 66,
+      "healing": 1902,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Graceful Detonation", "level": 1, "maxLevel": 5, "cost": 3, "description": "Deploys a mine that deals Mystic AoE DMG to enemies in range." },
+      "basic": { "name": "Surprise Gift", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Mystic DMG to enemies in a circular area." },
+      "enhanced": { "name": "Elegant Service", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Increases ATK." },
+      "sub": { "name": "Maid’s Devotion", "level": 1, "maxLevel": 10, "description": "Increases allies’ Mystic Effectiveness." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 2, "category": "Hairpin", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 3, "category": "Watch", "tier": 0, "level": 0, "bonusSummary": "Unequipped" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": false,
+      "name": "Silent Solution",
+      "stars": 1,
+      "level": 0,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Murokasa Akane",
+      "age": "16",
+      "birthday": "April 1",
+      "height": "164 cm",
+      "hobbies": "Cleaning, cooking, explosives handling",
+      "cv": "Yumi Hara",
+      "illustrator": "Mx2j",
+      "quote": "Shall I clear the table for you, Master?",
+      "bio": "Akane dressed in a bunny suit for C&C’s undercover cruise ship operation."
+    }
+  },
+  {
+    "slug": "akari",
+    "name": "Akari",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Gourmet Research Society",
+    "weaponType": "AR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Middle",
+    "attackType": "Explosive",
+    "defenseType": "Heavy",
+    "baseRarity": 2,
+    "currentStars": 5,
+    "level": 87,
+    "maxLevel": 90,
+    "bondRank": 30,
+    "terrain": { "urban": "A", "outdoor": "A", "indoor": "B" },
+    "assets": {
+      "avatar": "/images/students/akari/avatar.png",
+      "portrait": "/images/students/akari/portrait.png"
+    },
+    "stats": {
+      "hp": 43975,
+      "atk": 6447,
+      "def": 107,
+      "healing": 5529,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Feast of Destruction", "level": 5, "maxLevel": 5, "cost": 4, "description": "Fires an explosive grenade dealing AoE Explosive DMG." },
+      "basic": { "name": "Hearty Appetite", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically boosts own ATK." },
+      "enhanced": { "name": "Insatiable Hunger", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases Max HP and ATK." },
+      "sub": { "name": "Second Helping", "level": 10, "maxLevel": 10, "description": "Chance on Normal Attack to increase ATK." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 8, "level": 60, "bonusSummary": "Hat Tier 8 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 8, "level": 60, "bonusSummary": "Hairpin Tier 8 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 8, "level": 60, "bonusSummary": "Watch Tier 8 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Bottomless",
+      "stars": 4,
+      "level": 50,
+      "maxLevel": 60,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Wanibuchi Akari",
+      "age": "17",
+      "birthday": "December 9",
+      "height": "167 cm",
+      "hobbies": "Eating competitions, gourmet tours",
+      "cv": "Yuki Morishima",
+      "illustrator": "mimo",
+      "quote": "Fufu~ Everything looks so delicious today!",
+      "bio": "A cheerful member of Gehenna’s Gourmet Research Society famous for her bottomless appetite."
+    }
+  },
+  {
+    "slug": "akari-new-year",
+    "name": "Akari",
+    "variant": "New Year",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Gourmet Research Society",
+    "weaponType": "AR",
+    "squad": "Special",
+    "role": "Tactical Support",
+    "position": "Back",
+    "attackType": "Mystic",
+    "defenseType": "Special",
+    "baseRarity": 3,
+    "currentStars": 3,
+    "level": 1,
+    "maxLevel": 90,
+    "bondRank": 13,
+    "terrain": { "urban": "B", "outdoor": "S", "indoor": "D" },
+    "assets": {
+      "avatar": "/images/students/akari-new-year/avatar.png",
+      "portrait": "/images/students/akari-new-year/portrait.png"
+    },
+    "stats": {
+      "hp": 4283,
+      "atk": 443,
+      "def": 94,
+      "healing": 2070,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "New Year Delivery", "level": 1, "maxLevel": 5, "cost": 5, "description": "Summons a tactical vehicle that buffs nearby allies’ Mystic Effectiveness and Attack Speed." },
+      "basic": { "name": "Festive Serving", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically boosts ally Attack Speed." },
+      "enhanced": { "name": "Gourmet Spirit", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Increases Max HP." },
+      "sub": { "name": "New Year Blessing", "level": 1, "maxLevel": 10, "description": "Increases allies’ Attack Speed." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 2, "category": "Bag", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 3, "category": "Watch", "tier": 0, "level": 0, "bonusSummary": "Unequipped" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": false,
+      "name": "Bottomless",
+      "stars": 1,
+      "level": 0,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Wanibuchi Akari",
+      "age": "17",
+      "birthday": "December 9",
+      "height": "167 cm",
+      "hobbies": "Eating competitions, gourmet tours",
+      "cv": "Yuki Morishima",
+      "illustrator": "mimo",
+      "quote": "Happy New Year, Sensei! Ready for a festive feast?",
+      "bio": "Akari celebrating the New Year in a kimono while piloting a food delivery vehicle."
+    }
+  },
+  {
+    "slug": "ako",
+    "name": "Ako",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Prefect Team",
+    "weaponType": "HG",
+    "squad": "Special",
+    "role": "Support",
+    "position": "Back",
+    "attackType": "Mystic",
+    "defenseType": "Heavy",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 31,
+    "terrain": { "urban": "D", "outdoor": "B", "indoor": "S" },
+    "assets": {
+      "avatar": "/images/students/ako/avatar.png",
+      "portrait": "/images/students/ako/portrait.png"
+    },
+    "stats": {
+      "hp": 46055,
+      "atk": 3934,
+      "def": 103,
+      "healing": 11222,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Share Reconnaissance Data", "level": 5, "maxLevel": 5, "cost": 3, "description": "Significantly increases 1 ally’s CRIT and CRIT DMG for 16s." },
+      "basic": { "name": "Resupply Plan", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Every 45s, heals the ally with the lowest HP." },
+      "enhanced": { "name": "Support Preparation", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases Healing." },
+      "sub": { "name": "Logistics Assistance", "level": 10, "maxLevel": 10, "description": "Increases all allies’ CRIT DMG." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Gloves", "tier": 9, "level": 65, "bonusSummary": "Gloves Tier 9 bonus stats" },
+      { "slot": 2, "category": "Badge", "tier": 9, "level": 65, "bonusSummary": "Badge Tier 9 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 9, "level": 65, "bonusSummary": "Necklace Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Hot Shot",
+      "stars": 2,
+      "level": 40,
+      "maxLevel": 40,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Amau Ako",
+      "age": "17",
+      "birthday": "December 22",
+      "height": "165 cm",
+      "hobbies": "Administrative planning, supporting Hina",
+      "cv": "Marika Kouno",
+      "illustrator": "DoReMi",
+      "quote": "Keep it concise, Sensei. My schedule is packed.",
+      "bio": "Senior Administrative Officer of Gehenna’s Prefect Team and one of Kivotos’s premier critical-damage buffers."
+    }
+  },
+  {
+    "slug": "ako-dress",
+    "name": "Ako",
+    "variant": "Dress",
+    "pinned": true,
+    "school": "Gehenna",
+    "club": "Prefect Team",
+    "weaponType": "HG",
+    "squad": "Striker",
+    "role": "Support",
+    "position": "Middle",
+    "attackType": "Explosive",
+    "defenseType": "Special",
+    "baseRarity": 3,
+    "currentStars": 3,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 20,
+    "terrain": { "urban": "D", "outdoor": "S", "indoor": "B" },
+    "assets": {
+      "avatar": "/images/students/ako-dress/avatar.png",
+      "portrait": "/images/students/ako-dress/portrait.png"
+    },
+    "stats": {
+      "hp": 36591,
+      "atk": 2437,
+      "def": 99,
+      "healing": 5060,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Security Operation", "level": 5, "maxLevel": 5, "cost": 5, "description": "Increases CRIT and CRIT DMG of allies in a circular area and reduces enemy DEF." },
+      "basic": { "name": "Prefect’s Guidance", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically reduces target enemy DEF." },
+      "enhanced": { "name": "Poised Composure", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Increases Max HP." },
+      "sub": { "name": "Evening Protocol", "level": 7, "maxLevel": 10, "description": "Enhances team buff efficiency during EX Skill." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 9, "level": 65, "bonusSummary": "Shoes Tier 9 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 5, "level": 45, "bonusSummary": "Hairpin Tier 5 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 9, "level": 65, "bonusSummary": "Watch Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": false,
+      "name": "Hot Shot",
+      "stars": 1,
+      "level": 0,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Amau Ako",
+      "age": "17",
+      "birthday": "December 22",
+      "height": "165 cm",
+      "hobbies": "Administrative planning, evening security",
+      "cv": "Marika Kouno",
+      "illustrator": "DoReMi",
+      "quote": "This dress is strictly for official Gehenna banquet duties!",
+      "bio": "Ako in an elegant evening gown overseeing security at Gehenna’s grand party."
+    }
+  },
+  {
+    "slug": "aoba",
+    "name": "Aoba",
+    "pinned": false,
+    "school": "Highlander",
+    "club": "Highlander Railroad Academy",
+    "weaponType": "SG",
+    "squad": "Striker",
+    "role": "Tank",
+    "position": "Front",
+    "attackType": "Sonic",
+    "defenseType": "Light",
+    "baseRarity": 1,
+    "currentStars": 4,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 14,
+    "terrain": { "urban": "B", "outdoor": "C", "indoor": "A" },
+    "assets": {
+      "avatar": "/images/students/aoba/avatar.png",
+      "portrait": "/images/students/aoba/portrait.png"
+    },
+    "stats": {
+      "hp": 75712,
+      "atk": 5430,
+      "def": 2553,
+      "healing": 4615,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 450,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Safety Barrier", "level": 4, "maxLevel": 5, "cost": 3, "description": "Repositions forward, gains a protective shield, and deals Sonic DMG." },
+      "basic": { "name": "Track Check", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Sonic DMG and boosts own DEF." },
+      "enhanced": { "name": "Reinforced Frame", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Increases DEF and Max HP." },
+      "sub": { "name": "Steady Conduct", "level": 7, "maxLevel": 10, "description": "Increases survivability while shielded." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 9, "level": 65, "bonusSummary": "Shoes Tier 9 bonus stats" },
+      { "slot": 2, "category": "Bag", "tier": 10, "level": 70, "bonusSummary": "Bag Tier 10 bonus stats" },
+      { "slot": 3, "category": "Charm", "tier": 10, "level": 70, "bonusSummary": "Charm Tier 10 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": false,
+      "name": "Rail Guard",
+      "stars": 1,
+      "level": 0,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Aoba",
+      "age": "15",
+      "birthday": "May 12",
+      "height": "154 cm",
+      "hobbies": "Railroad maintenance, quiet breaks",
+      "cv": "TBD",
+      "illustrator": "Blue Archive Team",
+      "quote": "All tracks clear... I think. Please watch your step, Sensei.",
+      "bio": "A dedicated frontline tank from Highlander Railroad Academy equipped with high-DEF gear."
+    }
+  },
+  {
+    "slug": "aris",
+    "name": "Aris",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "Game Development Department",
+    "weaponType": "RG",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Mystic",
+    "defenseType": "Special",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 85,
+    "maxLevel": 90,
+    "bondRank": 31,
+    "terrain": { "urban": "B", "outdoor": "D", "indoor": "S" },
+    "assets": {
+      "avatar": "/images/students/aris/avatar.png",
+      "portrait": "/images/students/aris/portrait.png"
+    },
+    "stats": {
+      "hp": 25233,
+      "atk": 11000,
+      "def": 356,
+      "healing": 6275,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Balance Collapse", "level": 5, "maxLevel": 5, "cost": 6, "description": "Fires a piercing railgun beam dealing massive Mystic DMG in a straight line." },
+      "basic": { "name": "Light, Gather!", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically charges energy stacks and boosts CRIT." },
+      "enhanced": { "name": "Stronger Light!", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK." },
+      "sub": { "name": "Awaken, Supernova!", "level": 10, "maxLevel": 10, "description": "Boosts CRIT rate based on energy charge." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 7, "level": 55, "bonusSummary": "Hat Tier 7 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 6, "level": 50, "bonusSummary": "Hairpin Tier 6 bonus stats" },
+      { "slot": 3, "category": "Charm", "tier": 7, "level": 55, "bonusSummary": "Charm Tier 7 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Sword of Light",
+      "stars": 2,
+      "level": 40,
+      "maxLevel": 40,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "bondGear": {
+      "unlocked": true,
+      "name": "Retro Game Cartridge",
+      "tier": 1,
+      "bonusStat": "Grants bonus combat stats and Basic Skill+ at Tier 2."
+    },
+    "profile": {
+      "fullName": "Tendou Aris",
+      "age": "Unknown",
+      "birthday": "March 25",
+      "height": "152 cm",
+      "hobbies": "Playing RPGs with friends",
+      "cv": "Minami Tanaka",
+      "illustrator": "DoReMi",
+      "quote": "Panpakapan! Aris has leveled up!",
+      "bio": "The enthusiastic hero of Millennium’s Game Development Department wielding the massive railgun Sword of Light."
+    }
+  },
+  {
+    "slug": "aris-armed",
+    "name": "Aris",
+    "variant": "Armed",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "Game Development Department",
+    "weaponType": "AR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Middle",
+    "attackType": "Mystic",
+    "defenseType": "Composite",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 21,
+    "terrain": { "urban": "SS", "outdoor": "D", "indoor": "A" },
+    "assets": {
+      "avatar": "/images/students/aris-armed/avatar.png",
+      "portrait": "/images/students/aris-armed/portrait.png"
+    },
+    "stats": {
+      "hp": 48636,
+      "atk": 11064,
+      "def": 93,
+      "healing": 5773,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Full Burst Overdrive", "level": 5, "maxLevel": 5, "cost": 5, "description": "Unleashes concentrated Mystic fire with massive burst scaling." },
+      "basic": { "name": "Tactical Lock-On", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Mystic DMG and boosts own ATK." },
+      "enhanced": { "name": "Combat Core", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK and CRIT DMG." },
+      "sub": { "name": "Heroic Resonance", "level": 10, "maxLevel": 10, "description": "Deals bonus Mystic DMG on critical hits." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 10, "level": 70, "bonusSummary": "Hat Tier 10 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 10, "level": 70, "bonusSummary": "Hairpin Tier 10 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 10, "level": 70, "bonusSummary": "Watch Tier 10 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Sword of Light: Overdrive",
+      "stars": 4,
+      "level": 60,
+      "maxLevel": 60,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Tendou Aris",
+      "age": "Unknown",
+      "birthday": "March 25",
+      "height": "152 cm",
+      "hobbies": "Playing RPGs, protecting Kivotos",
+      "cv": "Minami Tanaka",
+      "illustrator": "DoReMi",
+      "quote": "Combat mode engaged! Aris will protect everyone!",
+      "bio": "Aris outfitted in full tactical combat gear with Composite armor and maximum UE4 firepower."
+    }
+  },
+  {
+    "slug": "aris-maid",
+    "name": "Aris",
+    "variant": "Maid",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "Game Development Department",
+    "weaponType": "RG",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Mystic",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 28,
+    "terrain": { "urban": "S", "outdoor": "B", "indoor": "D" },
+    "assets": {
+      "avatar": "/images/students/aris-maid/avatar.png",
+      "portrait": "/images/students/aris-maid/portrait.png"
+    },
+    "stats": {
+      "hp": 36516,
+      "atk": 9789,
+      "def": 434,
+      "healing": 5724,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Clean Sweep!", "level": 5, "maxLevel": 5, "cost": 4, "description": "Fires an ultra-high-multiplier single-target Mystic beam." },
+      "basic": { "name": "Maid’s Dedication", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "BondGearT2", "description": "Periodically increases own CRIT DMG." },
+      "enhanced": { "name": "Sparkling Clean", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Increases ATK." },
+      "sub": { "name": "Heroic Service", "level": 10, "maxLevel": 10, "description": "Increases Mystic Effectiveness when using EX Skill." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 9, "level": 65, "bonusSummary": "Hat Tier 9 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 8, "level": 60, "bonusSummary": "Hairpin Tier 8 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 8, "level": 60, "bonusSummary": "Watch Tier 8 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Sword of Light",
+      "stars": 1,
+      "level": 30,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "bondGear": {
+      "unlocked": true,
+      "name": "Maid Feather Duster",
+      "tier": 2,
+      "bonusStat": "Grants bonus combat stats and Basic Skill+ at Tier 2."
+    },
+    "profile": {
+      "fullName": "Tendou Aris",
+      "age": "Unknown",
+      "birthday": "March 25",
+      "height": "152 cm",
+      "hobbies": "Maid training, playing RPGs",
+      "cv": "Minami Tanaka",
+      "illustrator": "DoReMi",
+      "quote": "Welcome home, Master Sensei! Maid Hero Aris is ready!",
+      "bio": "Aris in a maid outfit trained by C&C, capable of devastating single-target Mystic bursts."
+    }
+  },
+  {
+    "slug": "aru",
+    "name": "Aru",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Problem Solver 68",
+    "weaponType": "SR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Explosive",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 28,
+    "terrain": { "urban": "SS", "outdoor": "B", "indoor": "D" },
+    "assets": {
+      "avatar": "/images/students/aru/avatar.png",
+      "portrait": "/images/students/aru/portrait.png"
+    },
+    "stats": {
+      "hp": 44713,
+      "atk": 9442,
+      "def": 109,
+      "healing": 5694,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Hardboiled Shot", "level": 5, "maxLevel": 5, "cost": 4, "description": "Deals massive Explosive DMG to 1 enemy, then triggers a circular explosion." },
+      "basic": { "name": "Noir Shoot+", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "BondGearT2", "description": "Every 25s, fires an explosive round dealing AoE Explosive DMG." },
+      "enhanced": { "name": "President’s Dignity", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases CRIT DMG." },
+      "sub": { "name": "Outlaw’s Mindset", "level": 10, "maxLevel": 10, "description": "Increases CRIT when activating EX Skill." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 9, "level": 65, "bonusSummary": "Hat Tier 9 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 9, "level": 65, "bonusSummary": "Hairpin Tier 9 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 9, "level": 65, "bonusSummary": "Watch Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Wine Red Admire",
+      "stars": 4,
+      "level": 50,
+      "maxLevel": 60,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "bondGear": {
+      "unlocked": true,
+      "name": "Problem Solver 68 Business Card",
+      "tier": 2,
+      "bonusStat": "Grants bonus combat stats and Basic Skill+ at Tier 2."
+    },
+    "profile": {
+      "fullName": "Rikuhachima Aru",
+      "age": "16",
+      "birthday": "March 12",
+      "height": "160 cm",
+      "hobbies": "Studying business management, acting hardboiled",
+      "cv": "Reina Kondo",
+      "illustrator": "DoReMi",
+      "quote": "Fufufu, leave it to Problem Solver 68!",
+      "bio": "The self-proclaimed hardboiled outlaw and president of Problem Solver 68."
+    }
+  },
+  {
+    "slug": "aru-dress",
+    "name": "Aru",
+    "variant": "Dress",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Problem Solver 68",
+    "weaponType": "SR",
+    "squad": "Striker",
+    "role": "Support",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Heavy",
+    "baseRarity": 3,
+    "currentStars": 4,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 19,
+    "terrain": { "urban": "D", "outdoor": "B", "indoor": "S" },
+    "assets": {
+      "avatar": "/images/students/aru-dress/avatar.png",
+      "portrait": "/images/students/aru-dress/portrait.png"
+    },
+    "stats": {
+      "hp": 33583,
+      "atk": 6468,
+      "def": 94,
+      "healing": 7273,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Dignity of an Outlaw", "level": 5, "maxLevel": 5, "cost": 3, "description": "Significantly increases 1 ally’s CRIT DMG for 25s." },
+      "basic": { "name": "VIP Reception", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically boosts ally ATK." },
+      "enhanced": { "name": "Elegant Presence", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Increases Max HP." },
+      "sub": { "name": "High-Society Tactics", "level": 10, "maxLevel": 10, "description": "Increases CRIT DMG of allies." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 10, "level": 70, "bonusSummary": "Hat Tier 10 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 10, "level": 70, "bonusSummary": "Hairpin Tier 10 bonus stats" },
+      { "slot": 3, "category": "Charm", "tier": 10, "level": 70, "bonusSummary": "Charm Tier 10 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": false,
+      "name": "Wine Red Admire",
+      "stars": 1,
+      "level": 0,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Rikuhachima Aru",
+      "age": "16",
+      "birthday": "March 12",
+      "height": "160 cm",
+      "hobbies": "Hosting VIP clients, looking glamorous",
+      "cv": "Reina Kondo",
+      "illustrator": "DoReMi",
+      "quote": "A true outlaw shines brightest at a gala!",
+      "bio": "Aru dressed in a stunning crimson evening dress, acting as a premier Striker CRIT DMG buffer."
+    }
+  },
+  {
+    "slug": "aru-new-year",
+    "name": "Aru",
+    "variant": "New Year",
+    "pinned": true,
+    "school": "Gehenna",
+    "club": "Problem Solver 68",
+    "weaponType": "SR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Special",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 31,
+    "terrain": { "urban": "D", "outdoor": "B", "indoor": "SS" },
+    "assets": {
+      "avatar": "/images/students/aru-new-year/avatar.png",
+      "portrait": "/images/students/aru-new-year/portrait.png"
+    },
+    "stats": {
+      "hp": 38915,
+      "atk": 7976,
+      "def": 108,
+      "healing": 5720,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "New Year’s Greeting", "level": 5, "maxLevel": 5, "cost": 6, "description": "Fires a ricocheting Piercing shot that bounces between up to 12 enemies." },
+      "basic": { "name": "Lucky Charm", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically generates stacks of Evil Deeds." },
+      "enhanced": { "name": "Hardboiled Resolution", "level": 7, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK." },
+      "sub": { "name": "New Year’s Windfall", "level": 10, "maxLevel": 10, "description": "Consumes stacks to recover Skill Cost." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 9, "level": 65, "bonusSummary": "Hat Tier 9 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 7, "level": 55, "bonusSummary": "Hairpin Tier 7 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 9, "level": 65, "bonusSummary": "Watch Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Wine Red Admire",
+      "stars": 3,
+      "level": 40,
+      "maxLevel": 50,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Rikuhachima Aru",
+      "age": "16",
+      "birthday": "March 12",
+      "height": "160 cm",
+      "hobbies": "Shrine visits, planning big New Year goals",
+      "cv": "Reina Kondo",
+      "illustrator": "DoReMi",
+      "quote": "Happy New Year, Sensei! This year belongs to Problem Solver 68!",
+      "bio": "Aru in a traditional furisode kimono, excelling in multi-target indoor Piercing battles."
+    }
+  },
+  {
+    "slug": "asuna",
+    "name": "Asuna",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "C&C",
+    "weaponType": "AR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Middle",
+    "attackType": "Mystic",
+    "defenseType": "Light",
+    "baseRarity": 1,
+    "currentStars": 5,
+    "level": 60,
+    "maxLevel": 90,
+    "bondRank": 29,
+    "terrain": { "urban": "A", "outdoor": "B", "indoor": "B" },
+    "assets": {
+      "avatar": "/images/students/asuna/avatar.png",
+      "portrait": "/images/students/asuna/portrait.png"
+    },
+    "stats": {
+      "hp": 23078,
+      "atk": 3585,
+      "def": 81,
+      "healing": 4423,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "I’m Coming Through!", "level": 1, "maxLevel": 5, "cost": 2, "description": "Dashes to a target location and increases Attack Speed." },
+      "basic": { "name": "Watch Out!", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically increases own Evasion." },
+      "enhanced": { "name": "Full Throttle", "level": 1, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases CRIT DMG." },
+      "sub": { "name": "Let’s Go!", "level": 1, "maxLevel": 10, "description": "Increases Movement Speed when activating EX Skill." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Gloves", "tier": 5, "level": 45, "bonusSummary": "Gloves Tier 5 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 3, "level": 30, "bonusSummary": "Hairpin Tier 3 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 3, "level": 30, "bonusSummary": "Watch Tier 3 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Surprise Party",
+      "stars": 4,
+      "level": 1,
+      "maxLevel": 60,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Ichinose Asuna",
+      "age": "17",
+      "birthday": "March 24",
+      "height": "167 cm",
+      "hobbies": "Having fun, trusting her intuition",
+      "cv": "Ikumi Hasegawa",
+      "illustrator": "Mx2j",
+      "quote": "Master! Let’s go on an adventure together!",
+      "bio": "The ever-cheerful C&C agent 01 whose uncanny intuition solves missions effortlessly."
+    }
+  },
+  {
+    "slug": "asuna-bunny",
+    "name": "Asuna",
+    "variant": "Bunny",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "C&C",
+    "weaponType": "AR",
+    "squad": "Striker",
+    "role": "Support",
+    "position": "Middle",
+    "attackType": "Mystic",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 45,
+    "maxLevel": 90,
+    "bondRank": 25,
+    "terrain": { "urban": "D", "outdoor": "B", "indoor": "SS" },
+    "assets": {
+      "avatar": "/images/students/asuna-bunny/avatar.png",
+      "portrait": "/images/students/asuna-bunny/portrait.png"
+    },
+    "stats": {
+      "hp": 17306,
+      "atk": 2112,
+      "def": 60,
+      "healing": 4128,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Playing with Me?", "level": 1, "maxLevel": 5, "cost": 5, "description": "Deals Mystic AoE DMG and lowers enemies’ DEF." },
+      "basic": { "name": "Lucky Bunny+", "level": 1, "maxLevel": 10, "upgraded": true, "upgradeSource": "BondGearT2", "description": "Periodically boosts own ATK." },
+      "enhanced": { "name": "High Spirits", "level": 1, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases Max HP." },
+      "sub": { "name": "Exciting Time!", "level": 1, "maxLevel": 10, "description": "Increases ATK speed during combat." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Gloves", "tier": 1, "level": 1, "bonusSummary": "Gloves Tier 1 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 1, "level": 1, "bonusSummary": "Hairpin Tier 1 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 1, "level": 1, "bonusSummary": "Watch Tier 1 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Surprise Party",
+      "stars": 4,
+      "level": 1,
+      "maxLevel": 60,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "bondGear": {
+      "unlocked": true,
+      "name": "Golden Casino Chip",
+      "tier": 2,
+      "bonusStat": "Grants bonus combat stats and Basic Skill+ at Tier 2."
+    },
+    "profile": {
+      "fullName": "Ichinose Asuna",
+      "age": "17",
+      "birthday": "March 24",
+      "height": "167 cm",
+      "hobbies": "Having fun, casino games",
+      "cv": "Ikumi Hasegawa",
+      "illustrator": "Mx2j",
+      "quote": "Ta-da! How do I look in this bunny suit, Master?",
+      "bio": "Asuna in her famous bunny suit undercover disguise for C&C’s Odyssey cruise mission."
+    }
+  },
+  {
+    "slug": "asuna-school",
+    "name": "Asuna",
+    "variant": "School",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "C&C",
+    "weaponType": "AR",
+    "squad": "Striker",
+    "role": "Support",
+    "position": "Middle",
+    "attackType": "Explosive",
+    "defenseType": "Heavy",
+    "baseRarity": 3,
+    "currentStars": 4,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 17,
+    "terrain": { "urban": "B", "outdoor": "S", "indoor": "D" },
+    "assets": {
+      "avatar": "/images/students/asuna-school/avatar.png",
+      "portrait": "/images/students/asuna-school/portrait.png"
+    },
+    "stats": {
+      "hp": 37152,
+      "atk": 5092,
+      "def": 97,
+      "healing": 7139,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Campus Cheer", "level": 5, "maxLevel": 5, "cost": 4, "description": "Greatly boosts ATK and Special Student synergy for allies." },
+      "basic": { "name": "Bright Smile", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Periodically increases ally ATK." },
+      "enhanced": { "name": "Millennium Pride", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Increases Max HP." },
+      "sub": { "name": "Positive Vibes", "level": 10, "maxLevel": 10, "description": "Increases Special allies’ ATK." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 10, "level": 70, "bonusSummary": "Shoes Tier 10 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 10, "level": 70, "bonusSummary": "Hairpin Tier 10 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 9, "level": 65, "bonusSummary": "Necklace Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": false,
+      "name": "Surprise Party",
+      "stars": 1,
+      "level": 0,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Ichinose Asuna",
+      "age": "17",
+      "birthday": "March 24",
+      "height": "167 cm",
+      "hobbies": "Campus life, hanging out with C&C",
+      "cv": "Ikumi Hasegawa",
+      "illustrator": "Mx2j",
+      "quote": "Going to class in uniform feels super fresh, Sensei!",
+      "bio": "Asuna wearing her Millennium school uniform, providing potent Explosive/Special support."
+    }
+  },
+  {
+    "slug": "atsuko",
+    "name": "Atsuko",
+    "pinned": false,
+    "school": "Arius",
+    "club": "Arius Squad",
+    "weaponType": "SMG",
+    "squad": "Striker",
+    "role": "Tank",
+    "position": "Front",
+    "attackType": "Explosive",
+    "defenseType": "Special",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 28,
+    "terrain": { "urban": "B", "outdoor": "D", "indoor": "S" },
+    "assets": {
+      "avatar": "/images/students/atsuko/avatar.png",
+      "portrait": "/images/students/atsuko/portrait.png"
+    },
+    "stats": {
+      "hp": 109530,
+      "atk": 3310,
+      "def": 151,
+      "healing": 10060,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 450,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "May This Be Enough", "level": 5, "maxLevel": 5, "cost": 4, "description": "Continuously heals allies in a large circular area around self for 20s." },
+      "basic": { "name": "Hiding", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically increases own Evasion." },
+      "enhanced": { "name": "Teaching of the Royal Blood", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Increases Evasion and Max HP." },
+      "sub": { "name": "Even If It Hurts", "level": 10, "maxLevel": 10, "description": "Increases Evasion further when HP is low." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 9, "level": 65, "bonusSummary": "Shoes Tier 9 bonus stats" },
+      { "slot": 2, "category": "Badge", "tier": 9, "level": 65, "bonusSummary": "Badge Tier 9 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 9, "level": 65, "bonusSummary": "Necklace Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Scorpion",
+      "stars": 1,
+      "level": 30,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Hakari Atsuko",
+      "age": "15",
+      "birthday": "January 20",
+      "height": "158 cm",
+      "hobbies": "Gardening, studying flowers",
+      "cv": "Kana Hanazawa",
+      "illustrator": "9ml",
+      "quote": "I want to learn more about this world, Sensei.",
+      "bio": "The gentle \"Princess\" of Arius Squad, combining high-evasion tanking with sustained AoE healing."
+    }
+  },
+  {
+    "slug": "atsuko-swimsuit",
+    "name": "Atsuko",
+    "variant": "Swimsuit",
+    "pinned": false,
+    "school": "Arius",
+    "club": "Arius Squad",
+    "weaponType": "SMG",
+    "squad": "Special",
+    "role": "Healer",
+    "position": "Back",
+    "attackType": "Sonic",
+    "defenseType": "Special",
+    "baseRarity": 1,
+    "currentStars": 4,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 18,
+    "terrain": { "urban": "B", "outdoor": "B", "indoor": "B" },
+    "assets": {
+      "avatar": "/images/students/atsuko-swimsuit/avatar.png",
+      "portrait": "/images/students/atsuko-swimsuit/portrait.png"
+    },
+    "stats": {
+      "hp": 47597,
+      "atk": 4250,
+      "def": 526,
+      "healing": 13319,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Ocean Breeze", "level": 5, "maxLevel": 5, "cost": 2, "description": "Rapidly heals 1 ally with low cost." },
+      "basic": { "name": "Sunlit Care", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Periodically heals an ally over time." },
+      "enhanced": { "name": "Summer Vitality", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Increases Healing." },
+      "sub": { "name": "Warm Memories", "level": 7, "maxLevel": 10, "description": "Increases allies’ Attack Speed." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 7, "level": 55, "bonusSummary": "Shoes Tier 7 bonus stats" },
+      { "slot": 2, "category": "Badge", "tier": 7, "level": 55, "bonusSummary": "Badge Tier 7 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 7, "level": 55, "bonusSummary": "Necklace Tier 7 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": false,
+      "name": "Scorpion",
+      "stars": 1,
+      "level": 0,
+      "maxLevel": 30,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Hakari Atsuko",
+      "age": "15",
+      "birthday": "January 20",
+      "height": "158 cm",
+      "hobbies": "Beach walks, taking photos of flowers",
+      "cv": "Kana Hanazawa",
+      "illustrator": "9ml",
+      "quote": "The ocean is so wide and peaceful...",
+      "bio": "Atsuko enjoying a summer vacation by the sea, offering fast low-cost healing support."
+    }
+  },
+  {
+    "slug": "ayane",
+    "name": "Ayane",
+    "pinned": false,
+    "school": "Abydos",
+    "club": "Foreclosure Task Force",
+    "weaponType": "HG",
+    "squad": "Special",
+    "role": "Healer",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Light",
+    "baseRarity": 2,
+    "currentStars": 5,
+    "level": 70,
+    "maxLevel": 90,
+    "bondRank": 29,
+    "terrain": { "urban": "B", "outdoor": "A", "indoor": "A" },
+    "assets": {
+      "avatar": "/images/students/ayane/avatar.png",
+      "portrait": "/images/students/ayane/portrait.png"
+    },
+    "stats": {
+      "hp": 23893,
+      "atk": 1858,
+      "def": 114,
+      "healing": 11114,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Emergency Medical Aid", "level": 3, "maxLevel": 5, "cost": 4, "description": "Heals all allies in a circular area." },
+      "basic": { "name": "Encourage", "level": 4, "maxLevel": 10, "upgraded": false, "description": "Periodically increases 1 ally’s DEF." },
+      "enhanced": { "name": "Steady Support", "level": 4, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases Healing." },
+      "sub": { "name": "Logistics Boost", "level": 4, "maxLevel": 10, "description": "Increases all allies’ Max HP." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 5, "level": 45, "bonusSummary": "Shoes Tier 5 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 4, "level": 40, "bonusSummary": "Hairpin Tier 4 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 5, "level": 45, "bonusSummary": "Necklace Tier 5 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Common Sense",
+      "stars": 4,
+      "level": 1,
+      "maxLevel": 60,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Okusora Ayane",
+      "age": "15",
+      "birthday": "November 12",
+      "height": "153 cm",
+      "hobbies": "Accounting, organizing schedules",
+      "cv": "Sayaka Harada",
+      "illustrator": "Hwansang",
+      "quote": "Please stick to the plan, everyone!",
+      "bio": "The diligent secretary and voice of reason of Abydos’s Foreclosure Task Force."
+    }
+  },
+  {
+    "slug": "ayane-swimsuit",
+    "name": "Ayane",
+    "variant": "Swimsuit",
+    "pinned": false,
+    "school": "Abydos",
+    "club": "Foreclosure Task Force",
+    "weaponType": "HG",
+    "squad": "Special",
+    "role": "Tactical Support",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Light",
+    "baseRarity": 1,
+    "currentStars": 5,
+    "level": 35,
+    "maxLevel": 90,
+    "bondRank": 26,
+    "terrain": { "urban": "C", "outdoor": "A", "indoor": "B" },
+    "assets": {
+      "avatar": "/images/students/ayane-swimsuit/avatar.png",
+      "portrait": "/images/students/ayane-swimsuit/portrait.png"
+    },
+    "stats": {
+      "hp": 11200,
+      "atk": 2101,
+      "def": 52,
+      "healing": 4546,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 750,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Rainstorm Dispatch", "level": 1, "maxLevel": 5, "cost": 4, "description": "Deploys the Rainstorm helicopter to fire defense-ignoring Piercing missiles." },
+      "basic": { "name": "Air Support", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Helicopter periodically fires high-damage missiles." },
+      "enhanced": { "name": "Aerial Precision", "level": 1, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases CRIT." },
+      "sub": { "name": "Task Force Backup", "level": 1, "maxLevel": 10, "description": "Increases all allies’ CRIT DMG." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Gloves", "tier": 1, "level": 1, "bonusSummary": "Gloves Tier 1 bonus stats" },
+      { "slot": 2, "category": "Bag", "tier": 1, "level": 1, "bonusSummary": "Bag Tier 1 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 1, "level": 1, "bonusSummary": "Watch Tier 1 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Common Sense",
+      "stars": 2,
+      "level": 1,
+      "maxLevel": 40,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Okusora Ayane",
+      "age": "15",
+      "birthday": "November 12",
+      "height": "153 cm",
+      "hobbies": "Helicopter piloting, accounting",
+      "cv": "Sayaka Harada",
+      "illustrator": "Hwansang",
+      "quote": "Rainstorm One, ready for takeoff!",
+      "bio": "Ayane providing airborne helicopter fire support during Abydos’s summer resort mission."
+    }
+  },
+  {
+    "slug": "azusa",
+    "name": "Azusa",
+    "pinned": false,
+    "school": "Trinity",
+    "club": "Make-Up Work Club",
+    "weaponType": "AR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Middle",
+    "attackType": "Explosive",
+    "defenseType": "Heavy",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 30,
+    "terrain": { "urban": "B", "outdoor": "D", "indoor": "SS" },
+    "assets": {
+      "avatar": "/images/students/azusa/avatar.png",
+      "portrait": "/images/students/azusa/portrait.png"
+    },
+    "stats": {
+      "hp": 47986,
+      "atk": 4741,
+      "def": 108,
+      "healing": 5714,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Intulit Mortem", "level": 5, "maxLevel": 5, "cost": 5, "description": "Deals massive single-target Explosive DMG to 1 enemy." },
+      "basic": { "name": "Sagitta Mortis", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Every 30s, deals Explosive DMG and lowers target DEF." },
+      "enhanced": { "name": "Mors Certa", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases CRIT." },
+      "sub": { "name": "Spot Weakness", "level": 10, "maxLevel": 10, "description": "Deals additional Explosive DMG to debuffed enemies." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Gloves", "tier": 9, "level": 65, "bonusSummary": "Gloves Tier 9 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 9, "level": 65, "bonusSummary": "Hairpin Tier 9 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 8, "level": 60, "bonusSummary": "Watch Tier 8 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Et Omnia Vanitas",
+      "stars": 4,
+      "level": 50,
+      "maxLevel": 60,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Shirasu Azusa",
+      "age": "16",
+      "birthday": "December 26",
+      "height": "149 cm",
+      "hobbies": "None in particular (learning to enjoy everyday life)",
+      "cv": "Risa Taneda",
+      "illustrator": "NAMYO",
+      "quote": "Vanitas vanitatum, et omnia vanitas... Still, I will keep fighting.",
+      "bio": "A skilled tactical fighter of Trinity’s Make-Up Work Club specializing in indoor Explosive bossing."
+    }
+  },
+  {
+    "slug": "azusa-swimsuit",
+    "name": "Azusa",
+    "variant": "Swimsuit",
+    "pinned": true,
+    "school": "Trinity",
+    "club": "Make-Up Work Club",
+    "weaponType": "AR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Middle",
+    "attackType": "Mystic",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 31,
+    "terrain": { "urban": "C", "outdoor": "C", "indoor": "SS" },
+    "assets": {
+      "avatar": "/images/students/azusa-swimsuit/avatar.png",
+      "portrait": "/images/students/azusa-swimsuit/portrait.png"
+    },
+    "stats": {
+      "hp": 43975,
+      "atk": 5257,
+      "def": 95,
+      "healing": 6370,
+      "accuracy": 700,
+      "evasion": 800,
+      "crit": 220,
+      "critDmg": 20000,
+      "stability": 1350,
+      "range": 650,
+      "costRecovery": 700,
+      "ccPower": 100,
+      "ccResistance": 100
+    },
+    "skills": {
+      "ex": { "name": "Midsummer’s Chill", "level": 5, "maxLevel": 5, "cost": 5, "description": "Deals heavy Mystic DMG and applies sustained Chill DoT to 1 enemy." },
+      "basic": { "name": "Tide of Ruin", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Mystic DMG." },
+      "enhanced": { "name": "Summer Focus", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK." },
+      "sub": { "name": "Exposed Guard", "level": 10, "maxLevel": 10, "description": "Chance on attack to reduce enemy DEF." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Gloves", "tier": 9, "level": 65, "bonusSummary": "Gloves Tier 9 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 9, "level": 65, "bonusSummary": "Hairpin Tier 9 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 8, "level": 60, "bonusSummary": "Watch Tier 8 bonus stats" }
+    ],
+    "uniqueWeapon": {
+      "unlocked": true,
+      "name": "Et Omnia Vanitas",
+      "stars": 3,
+      "level": 50,
+      "maxLevel": 50,
+      "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2."
+    },
+    "profile": {
+      "fullName": "Shirasu Azusa",
+      "age": "16",
+      "birthday": "December 26",
+      "height": "149 cm",
+      "hobbies": "Swimming, collecting seashells with friends",
+      "cv": "Risa Taneda",
+      "illustrator": "NAMYO",
+      "quote": "So this is what a summer vacation with friends feels like...",
+      "bio": "Azusa in her swimsuit, bringing potent Mystic single-target DPS and defense reduction."
+    }
+  },
+  {
+    "slug": "cherino",
+    "name": "Cherino",
+    "pinned": false,
+    "school": "Red Winter",
+    "club": "Red Winter Office",
+    "weaponType": "HG",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Middle",
+    "attackType": "Piercing",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 31,
+    "terrain": { "urban": "B", "outdoor": "S", "indoor": "D" },
+    "assets": { "avatar": "/images/students/cherino/avatar.png", "portrait": "/images/students/cherino/portrait.png" },
+    "stats": { "hp": 83355, "atk": 4237, "def": 107, "healing": 5754, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 650, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Comrades, Charge!", "level": 5, "maxLevel": 5, "cost": 7, "description": "Summons Red Winter guards to deal massive screen-wide Piercing AoE DMG." },
+      "basic": { "name": "Purge!", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically marks the highest-ATK enemy and reduces their CRIT RES." },
+      "enhanced": { "name": "Mustache Dignity", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK." },
+      "sub": { "name": "Comrade Solidarity", "level": 10, "maxLevel": 10, "description": "Significantly increases Cost Recovery (boosted further per Red Winter ally)." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 10, "level": 70, "bonusSummary": "Shoes Tier 10 bonus stats" },
+      { "slot": 2, "category": "Badge", "tier": 10, "level": 70, "bonusSummary": "Badge Tier 10 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 10, "level": 70, "bonusSummary": "Watch Tier 10 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "Authority of the Purge", "stars": 2, "level": 40, "maxLevel": 40, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Renkawa Cherino", "age": "Unknown", "birthday": "October 27", "height": "128 cm", "hobbies": "Eating pudding, organizing purges, polishing her mustache", "cv": "Sakura Tange", "illustrator": "mimo", "quote": "Hmph! All glory to the great Chairwoman Cherino!", "bio": "The proud Chairwoman of Red Winter Federal Academy, famous for her screen-clearing Piercing EX Skill and top-tier Cost Recovery aura." }
+  },
+  {
+    "slug": "cherino-hot-spring",
+    "name": "Cherino",
+    "variant": "Hot Spring",
+    "pinned": false,
+    "school": "Red Winter",
+    "club": "Red Winter Office",
+    "weaponType": "HG",
+    "squad": "Special",
+    "role": "Tactical Support",
+    "position": "Back",
+    "attackType": "Explosive",
+    "defenseType": "Heavy",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 60,
+    "maxLevel": 90,
+    "bondRank": 26,
+    "terrain": { "urban": "SS", "outdoor": "B", "indoor": "D" },
+    "assets": { "avatar": "/images/students/cherino-hot-spring/avatar.png", "portrait": "/images/students/cherino-hot-spring/portrait.png" },
+    "stats": { "hp": 17356, "atk": 3757, "def": 78, "healing": 5341, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Purge No. 1, Roll Out!", "level": 3, "maxLevel": 5, "cost": 6, "description": "Deploys the Purge No. 1 tank to bombard enemies with Explosive AoE shells." },
+      "basic": { "name": "Hot Spring Bombardment+", "level": 4, "maxLevel": 10, "upgraded": true, "upgradeSource": "BondGearT2", "description": "Tank periodically fires Explosive AoE shells." },
+      "enhanced": { "name": "Chairwoman’s Majesty", "level": 4, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK." },
+      "sub": { "name": "Hot Spring Resort", "level": 4, "maxLevel": 10, "description": "Increases all allies’ CRIT DMG." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 3, "level": 30, "bonusSummary": "Hat Tier 3 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 3, "level": 30, "bonusSummary": "Hairpin Tier 3 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 3, "level": 30, "bonusSummary": "Watch Tier 3 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "Authority of the Purge", "stars": 4, "level": 1, "maxLevel": 60, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "bondGear": { "unlocked": true, "name": "Golden Rubber Duck", "tier": 2, "bonusStat": "Grants bonus combat stats and Basic Skill+ at Tier 2." },
+    "profile": { "fullName": "Renkawa Cherino", "age": "Unknown", "birthday": "October 27", "height": "128 cm", "hobbies": "Hot spring baths, commanding Purge No. 1", "cv": "Sakura Tange", "illustrator": "mimo", "quote": "Even in the hot spring, the revolution never rests!", "bio": "Cherino enjoying the Red Winter Hot Springs while commanding her signature Purge No. 1 tank." }
+  },
+  {
+    "slug": "chiaki",
+    "name": "Chiaki",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Pandemonium Society",
+    "weaponType": "AR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Middle",
+    "attackType": "Sonic",
+    "defenseType": "Special",
+    "baseRarity": 3,
+    "currentStars": 3,
+    "level": 1,
+    "maxLevel": 90,
+    "bondRank": 15,
+    "terrain": { "urban": "S", "outdoor": "D", "indoor": "B" },
+    "assets": { "avatar": "/images/students/chiaki/avatar.png", "portrait": "/images/students/chiaki/portrait.png" },
+    "stats": { "hp": 2745, "atk": 434, "def": 19, "healing": 1677, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 650, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Exclusive Scoop!", "level": 1, "maxLevel": 5, "cost": 4, "description": "Deals high single-target Sonic DMG with guaranteed critical scaling." },
+      "basic": { "name": "Flash Photography", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Sonic DMG to 1 enemy." },
+      "enhanced": { "name": "PR Professionalism", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Increases ATK." },
+      "sub": { "name": "Breaking News", "level": 1, "maxLevel": 10, "description": "Boosts CRIT DMG when EX Skill lands." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 2, "category": "Hairpin", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 3, "category": "Charm", "tier": 0, "level": 0, "bonusSummary": "Unequipped" }
+    ],
+    "uniqueWeapon": { "unlocked": false, "name": "Press Release", "stars": 1, "level": 0, "maxLevel": 30, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Motomiya Chiaki", "age": "16", "birthday": "September 17", "height": "158 cm", "hobbies": "Photography, publishing newsletters", "cv": "TBD", "illustrator": "Blue Archive Team", "quote": "Say cheese, Sensei! This is front-page material!", "bio": "The energetic public relations officer of Gehenna’s Pandemonium Society." }
+  },
+  {
+    "slug": "chiaki-swimsuit",
+    "name": "Chiaki",
+    "variant": "Swimsuit",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Pandemonium Society",
+    "weaponType": "AR",
+    "squad": "Special",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Heavy",
+    "baseRarity": 1,
+    "currentStars": 1,
+    "level": 1,
+    "maxLevel": 90,
+    "bondRank": 4,
+    "terrain": { "urban": "B", "outdoor": "A", "indoor": "D" },
+    "assets": { "avatar": "/images/students/chiaki-swimsuit/avatar.png", "portrait": "/images/students/chiaki-swimsuit/portrait.png" },
+    "stats": { "hp": 2204, "atk": 396, "def": 64, "healing": 1666, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Summer Special Issue", "level": 1, "maxLevel": 5, "cost": 4, "description": "Deals Piercing DMG to enemies in a targeted area." },
+      "basic": { "name": "Beach Snapshot", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Piercing DMG." },
+      "enhanced": { "name": "Sunlit Lens", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Increases ATK." },
+      "sub": { "name": "Vacation Coverage", "level": 1, "maxLevel": 10, "description": "Increases allies’ ATK." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 2, "category": "Hairpin", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 3, "category": "Watch", "tier": 0, "level": 0, "bonusSummary": "Unequipped" }
+    ],
+    "uniqueWeapon": { "unlocked": false, "name": "Press Release", "stars": 1, "level": 0, "maxLevel": 30, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Motomiya Chiaki", "age": "16", "birthday": "September 17", "height": "158 cm", "hobbies": "Beach photography, summer reporting", "cv": "TBD", "illustrator": "Blue Archive Team", "quote": "A summer scoop waits for no one, Sensei!", "bio": "Chiaki in her swimsuit capturing Pandemonium Society’s summer memories." }
+  },
+  {
+    "slug": "chihiro",
+    "name": "Chihiro",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "Veritas",
+    "weaponType": "AR",
+    "squad": "Special",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Heavy",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 80,
+    "maxLevel": 90,
+    "bondRank": 30,
+    "terrain": { "urban": "SS", "outdoor": "D", "indoor": "B" },
+    "assets": { "avatar": "/images/students/chihiro/avatar.png", "portrait": "/images/students/chihiro/portrait.png" },
+    "stats": { "hp": 31316, "atk": 4955, "def": 98, "healing": 8074, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Override", "level": 5, "maxLevel": 5, "cost": 3, "description": "Deals Piercing DMG to 1 enemy and inflicts Heavy Armor Stun for up to 7.5s." },
+      "basic": { "name": "Firewall", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Periodically reduces 1 enemy’s ATK." },
+      "enhanced": { "name": "Security Protocol", "level": 4, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK." },
+      "sub": { "name": "System Maintenance", "level": 7, "maxLevel": 10, "description": "Increases all allies’ Max HP." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 6, "level": 27, "bonusSummary": "Hat Tier 6 bonus stats" },
+      { "slot": 2, "category": "Badge", "tier": 7, "level": 1, "bonusSummary": "Badge Tier 7 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 5, "level": 45, "bonusSummary": "Necklace Tier 5 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "Code: Security", "stars": 4, "level": 1, "maxLevel": 60, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Kagami Chihiro", "age": "17", "birthday": "April 26", "height": "159 cm", "hobbies": "Cybersecurity, keeping Veritas out of trouble", "cv": "Aya Yamane", "illustrator": "mimo", "quote": "Security check complete. Now let’s get back to work.", "bio": "Deputy president of Millennium’s Veritas club, essential for heavy crowd-control against mechanical bosses like Hod." }
+  },
+  {
+    "slug": "chinatsu",
+    "name": "Chinatsu",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Prefect Team",
+    "weaponType": "HG",
+    "squad": "Special",
+    "role": "Healer",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Light",
+    "baseRarity": 1,
+    "currentStars": 5,
+    "level": 73,
+    "maxLevel": 90,
+    "bondRank": 30,
+    "terrain": { "urban": "B", "outdoor": "B", "indoor": "A" },
+    "assets": { "avatar": "/images/students/chinatsu/avatar.png", "portrait": "/images/students/chinatsu/portrait.png" },
+    "stats": { "hp": 25812, "atk": 2183, "def": 116, "healing": 13655, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Inject Relief", "level": 3, "maxLevel": 5, "cost": 4, "description": "Significantly heals 1 ally and cleanses a debuff at Lv.3+." },
+      "basic": { "name": "Emergency Care", "level": 4, "maxLevel": 10, "upgraded": false, "description": "Periodically boosts 1 ally’s Evasion." },
+      "enhanced": { "name": "Medical Training", "level": 7, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases Healing." },
+      "sub": { "name": "Prefect Logistics", "level": 4, "maxLevel": 10, "description": "Increases all allies’ DEF." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 6, "level": 50, "bonusSummary": "Shoes Tier 6 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 2, "level": 20, "bonusSummary": "Hairpin Tier 2 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 5, "level": 45, "bonusSummary": "Necklace Tier 5 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "Support Medic", "stars": 4, "level": 50, "maxLevel": 60, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "bondGear": { "unlocked": true, "name": "Prefect Medical Kit", "tier": 1, "bonusStat": "Grants bonus combat stats and Basic Skill+ at Tier 2." },
+    "profile": { "fullName": "Hino Chinatsu", "age": "15", "birthday": "August 22", "height": "159 cm", "hobbies": "Reading medical journals, organizing supplies", "cv": "Yuki Kuwahara", "illustrator": "DoReMi", "quote": "If you are injured, please report to me immediately.", "bio": "The calm and dependable medical officer of Gehenna’s Prefect Team." }
+  },
+  {
+    "slug": "chinatsu-hot-spring",
+    "name": "Chinatsu",
+    "variant": "Hot Spring",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Prefect Team",
+    "weaponType": "HG",
+    "squad": "Striker",
+    "role": "Support",
+    "position": "Middle",
+    "attackType": "Mystic",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 4,
+    "level": 87,
+    "maxLevel": 90,
+    "bondRank": 21,
+    "terrain": { "urban": "D", "outdoor": "B", "indoor": "S" },
+    "assets": { "avatar": "/images/students/chinatsu-hot-spring/avatar.png", "portrait": "/images/students/chinatsu-hot-spring/portrait.png" },
+    "stats": { "hp": 47948, "atk": 1862, "def": 97, "healing": 5828, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 650, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Rejuvenating Warmth", "level": 5, "maxLevel": 5, "cost": 2, "description": "Massively increases 1 ally’s Attack Speed for 30s." },
+      "basic": { "name": "Soothing Steam", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically grants a shield to an ally." },
+      "enhanced": { "name": "Relaxed Focus", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Increases Max HP." },
+      "sub": { "name": "Hot Spring Recovery", "level": 7, "maxLevel": 10, "description": "Increases own Attack Speed when using EX Skill." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 8, "level": 60, "bonusSummary": "Shoes Tier 8 bonus stats" },
+      { "slot": 2, "category": "Badge", "tier": 8, "level": 60, "bonusSummary": "Badge Tier 8 bonus stats" },
+      { "slot": 3, "category": "Charm", "tier": 8, "level": 60, "bonusSummary": "Charm Tier 8 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": false, "name": "Support Medic", "stars": 1, "level": 0, "maxLevel": 30, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Hino Chinatsu", "age": "15", "birthday": "August 22", "height": "159 cm", "hobbies": "Soaking in hot springs, quiet reading", "cv": "Yuki Kuwahara", "illustrator": "DoReMi", "quote": "Take a deep breath and relax, Sensei.", "bio": "Chinatsu taking a rare break at the hot springs, providing an ultra-efficient 2-cost Attack Speed buff." }
+  },
+  {
+    "slug": "chise",
+    "name": "Chise",
+    "pinned": false,
+    "school": "Hyakkiyako",
+    "club": "Yin-Yang Club",
+    "weaponType": "GL",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Middle",
+    "attackType": "Mystic",
+    "defenseType": "Heavy",
+    "baseRarity": 2,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 31,
+    "terrain": { "urban": "A", "outdoor": "B", "indoor": "A" },
+    "assets": { "avatar": "/images/students/chise/avatar.png", "portrait": "/images/students/chise/portrait.png" },
+    "stats": { "hp": 44433, "atk": 5925, "def": 110, "healing": 5645, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 650, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Oh, It’s Sparkling!", "level": 5, "maxLevel": 5, "cost": 4, "description": "Creates a Mystic AoE zone dealing continuous DMG over 10s." },
+      "basic": { "name": "Wondering Haiku", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Periodically fires a Mystic grenade dealing AoE DMG." },
+      "enhanced": { "name": "Dreamy Inspiration", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK." },
+      "sub": { "name": "Poetic Spark", "level": 10, "maxLevel": 10, "description": "Applies Burn-style Mystic DoT on attacks." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Gloves", "tier": 8, "level": 60, "bonusSummary": "Gloves Tier 8 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 8, "level": 60, "bonusSummary": "Hairpin Tier 8 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 7, "level": 55, "bonusSummary": "Watch Tier 7 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "Ominous Haiku", "stars": 4, "level": 50, "maxLevel": 60, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "bondGear": { "unlocked": true, "name": "Haiku Notebook", "tier": 1, "bonusStat": "Grants bonus combat stats and Basic Skill+ at Tier 2." },
+    "profile": { "fullName": "Waraku Chise", "age": "16", "birthday": "July 13", "height": "159 cm", "hobbies": "Writing haiku, daydreaming", "cv": "Kanae Itou", "illustrator": "9ml", "quote": "A gentle breeze blows... oh, a haiku just came to mind~", "bio": "An airheaded yet beloved poet of Hyakkiyako’s Yin-Yang Club who excels at sustained Mystic AoE damage." }
+  },
+  {
+    "slug": "chise-swimsuit",
+    "name": "Chise",
+    "variant": "Swimsuit",
+    "pinned": true,
+    "school": "Hyakkiyako",
+    "club": "Yin-Yang Club",
+    "weaponType": "GL",
+    "squad": "Striker",
+    "role": "Support",
+    "position": "Middle",
+    "attackType": "Mystic",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 22,
+    "terrain": { "urban": "B", "outdoor": "S", "indoor": "D" },
+    "assets": { "avatar": "/images/students/chise-swimsuit/avatar.png", "portrait": "/images/students/chise-swimsuit/portrait.png" },
+    "stats": { "hp": 40314, "atk": 5477, "def": 108, "healing": 8018, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 650, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Summer Fireworks", "level": 5, "maxLevel": 5, "cost": 6, "description": "Fires 3 Mystic AoE volleys that deal DMG and inflict Stun." },
+      "basic": { "name": "Beachside Verse+", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "BondGearT2", "description": "Periodically deals Mystic DMG and inflicts Stun." },
+      "enhanced": { "name": "Midsummer Calm", "level": 7, "maxLevel": 10, "upgraded": false, "description": "Increases CC Power." },
+      "sub": { "name": "Shining Waves", "level": 7, "maxLevel": 10, "description": "Deals bonus Mystic DoT to stunned enemies." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 9, "level": 65, "bonusSummary": "Hat Tier 9 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 9, "level": 65, "bonusSummary": "Hairpin Tier 9 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 9, "level": 65, "bonusSummary": "Necklace Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "Ominous Haiku", "stars": 1, "level": 1, "maxLevel": 30, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "bondGear": { "unlocked": true, "name": "Seashell Wind Chime", "tier": 2, "bonusStat": "Grants bonus combat stats and Basic Skill+ at Tier 2." },
+    "profile": { "fullName": "Waraku Chise", "age": "16", "birthday": "July 13", "height": "159 cm", "hobbies": "Beach haiku, watching fireworks", "cv": "Kanae Itou", "illustrator": "9ml", "quote": "The ocean sparkles like summer fireworks, Sensei~", "bio": "Chise in her swimsuit, specializing in triple-hit Mystic AoE stun crowd control." }
+  },
+  {
+    "slug": "eimi",
+    "name": "Eimi",
+    "pinned": false,
+    "school": "Millennium",
+    "club": "Super Phenomenon Task Force",
+    "weaponType": "SG",
+    "squad": "Striker",
+    "role": "Tank",
+    "position": "Front",
+    "attackType": "Explosive",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 3,
+    "level": 1,
+    "maxLevel": 90,
+    "bondRank": 12,
+    "terrain": { "urban": "S", "outdoor": "B", "indoor": "D" },
+    "assets": { "avatar": "/images/students/eimi/avatar.png", "portrait": "/images/students/eimi/portrait.png" },
+    "stats": { "hp": 3690, "atk": 138, "def": 201, "healing": 1609, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 450, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Unbreakable Will", "level": 1, "maxLevel": 5, "cost": 4, "description": "Continuously recovers a large percentage of HP over 20s." },
+      "basic": { "name": "Suppressing Fire", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Explosive DMG in a fan-shaped area." },
+      "enhanced": { "name": "Tough Constitution", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Increases Max HP." },
+      "sub": { "name": "Calm Endurance", "level": 1, "maxLevel": 10, "description": "Boosts Healing Received when HP is low." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 2, "category": "Bag", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 3, "category": "Charm", "tier": 0, "level": 0, "bonusSummary": "Unequipped" }
+    ],
+    "uniqueWeapon": { "unlocked": false, "name": "Multi-Task", "stars": 1, "level": 0, "maxLevel": 30, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Izumimoto Eimi", "age": "15", "birthday": "May 1", "height": "167 cm", "hobbies": "Spacing out, listening to music", "cv": "Akane Matsunaga", "illustrator": "POPQN", "quote": "It’s warm today... let’s finish this quickly.", "bio": "A stoic, self-sustaining frontline tank of Millennium’s Super Phenomenon Task Force." }
+  },
+  {
+    "slug": "eri",
+    "name": "Eri",
+    "pinned": false,
+    "school": "Wildhunt",
+    "club": "Wildhunt Academy of Arts",
+    "weaponType": "SR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Sonic",
+    "defenseType": "Special",
+    "baseRarity": 3,
+    "currentStars": 3,
+    "level": 1,
+    "maxLevel": 90,
+    "bondRank": 12,
+    "terrain": { "urban": "S", "outdoor": "B", "indoor": "D" },
+    "assets": { "avatar": "/images/students/eri/avatar.png", "portrait": "/images/students/eri/portrait.png" },
+    "stats": { "hp": 2488, "atk": 422, "def": 19, "healing": 1725, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Masterpiece Shot", "level": 1, "maxLevel": 5, "cost": 4, "description": "Fires a precision Sonic round dealing heavy DMG." },
+      "basic": { "name": "Creative Spark", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically increases own CRIT DMG." },
+      "enhanced": { "name": "Artistic Precision", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Increases ATK." },
+      "sub": { "name": "Finishing Touch", "level": 1, "maxLevel": 10, "description": "Boosts Sonic Effectiveness." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 2, "category": "Hairpin", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 3, "category": "Watch", "tier": 0, "level": 0, "bonusSummary": "Unequipped" }
+    ],
+    "uniqueWeapon": { "unlocked": false, "name": "Arcane Brush", "stars": 1, "level": 0, "maxLevel": 30, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Eri", "age": "16", "birthday": "TBD", "height": "156 cm", "hobbies": "Painting, occult arts", "cv": "TBD", "illustrator": "Blue Archive Team", "quote": "Every battle is a canvas waiting for its final stroke.", "bio": "A backline Sonic sniper from Wildhunt Academy of Arts." }
+  },
+  {
+    "slug": "erika",
+    "name": "Erika",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "Sparkle Club",
+    "weaponType": "SG",
+    "squad": "Special",
+    "role": "Support",
+    "position": "Back",
+    "attackType": "Sonic",
+    "defenseType": "Light",
+    "baseRarity": 3,
+    "currentStars": 3,
+    "level": 1,
+    "maxLevel": 90,
+    "bondRank": 4,
+    "terrain": { "urban": "S", "outdoor": "B", "indoor": "D" },
+    "assets": { "avatar": "/images/students/erika/avatar.png", "portrait": "/images/students/erika/portrait.png" },
+    "stats": { "hp": 3327, "atk": 295, "def": 99, "healing": 2000, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Dazzling Cheer", "level": 1, "maxLevel": 5, "cost": 3, "description": "Supports allies with Sonic utility and buffs." },
+      "basic": { "name": "Glittering Step", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically buffs ally stats." },
+      "enhanced": { "name": "Radiant Energy", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Increases Max HP." },
+      "sub": { "name": "Sparkle Sync", "level": 1, "maxLevel": 10, "description": "Increases allies’ Sonic Effectiveness." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 2, "category": "Bag", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 3, "category": "Necklace", "tier": 0, "level": 0, "bonusSummary": "Unequipped" }
+    ],
+    "uniqueWeapon": { "unlocked": false, "name": "Sparkle Shot", "stars": 1, "level": 0, "maxLevel": 30, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Hatami Erika", "age": "15", "birthday": "TBD", "height": "155 cm", "hobbies": "Shopping, hanging out with Kirara", "cv": "TBD", "illustrator": "Blue Archive Team", "quote": "Hey Sensei! Ready to make today super sparkly?", "bio": "A lively and fashionable student of Gehenna’s Sparkle Club." }
+  },
+  {
+    "slug": "fubuki",
+    "name": "Fubuki",
+    "pinned": false,
+    "school": "Valkyrie",
+    "club": "Public Safety Bureau",
+    "weaponType": "SR",
+    "squad": "Striker",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Heavy",
+    "baseRarity": 1,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 28,
+    "terrain": { "urban": "A", "outdoor": "B", "indoor": "C" },
+    "assets": { "avatar": "/images/students/fubuki/avatar.png", "portrait": "/images/students/fubuki/portrait.png" },
+    "stats": { "hp": 37185, "atk": 5725, "def": 108, "healing": 5711, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Sugar Rush Break", "level": 5, "maxLevel": 5, "cost": 4, "description": "Eats a donut to boost own ATK for 46s." },
+      "basic": { "name": "Stun Grenade", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Every 25s, deals Piercing DMG and inflicts Stun for 2.6s." },
+      "enhanced": { "name": "Slacking Pro", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases ATK." },
+      "sub": { "name": "Overtime Reluctance", "level": 7, "maxLevel": 10, "description": "Boosts CC Power when EX Skill is active." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 8, "level": 60, "bonusSummary": "Hat Tier 8 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 7, "level": 55, "bonusSummary": "Hairpin Tier 7 bonus stats" },
+      { "slot": 3, "category": "Watch", "tier": 9, "level": 65, "bonusSummary": "Watch Tier 9 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "Donut Break", "stars": 2, "level": 40, "maxLevel": 40, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Nemugaki Fubuki", "age": "15", "birthday": "October 29", "height": "149 cm", "hobbies": "Eating donuts, avoiding overtime", "cv": "Mayu Sagara", "illustrator": "mimo", "quote": "Sensei~ Is it time for a donut break yet?", "bio": "A donut-loving Valkyrie officer whose automatic Basic Skill stun makes her a staple against Hod." }
+  },
+  {
+    "slug": "fubuki-swimsuit",
+    "name": "Fubuki",
+    "variant": "Swimsuit",
+    "pinned": false,
+    "school": "Valkyrie",
+    "club": "Public Safety Bureau",
+    "weaponType": "SR",
+    "squad": "Special",
+    "role": "Dealer",
+    "position": "Back",
+    "attackType": "Explosive",
+    "defenseType": "Heavy",
+    "baseRarity": 3,
+    "currentStars": 3,
+    "level": 1,
+    "maxLevel": 90,
+    "bondRank": 4,
+    "terrain": { "urban": "B", "outdoor": "S", "indoor": "D" },
+    "assets": { "avatar": "/images/students/fubuki-swimsuit/avatar.png", "portrait": "/images/students/fubuki-swimsuit/portrait.png" },
+    "stats": { "hp": 2824, "atk": 478, "def": 65, "healing": 1913, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "Beach Patrol Shot", "level": 1, "maxLevel": 5, "cost": 4, "description": "Deals Explosive DMG that destroys enemy shields." },
+      "basic": { "name": "Lazy Lifeguard", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically deals Explosive DMG." },
+      "enhanced": { "name": "Shaded Umbrella", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Increases ATK." },
+      "sub": { "name": "Summer Break", "level": 1, "maxLevel": 10, "description": "Increases allies’ Explosive Effectiveness." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Hat", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 2, "category": "Bag", "tier": 0, "level": 0, "bonusSummary": "Unequipped" },
+      { "slot": 3, "category": "Watch", "tier": 0, "level": 0, "bonusSummary": "Unequipped" }
+    ],
+    "uniqueWeapon": { "unlocked": false, "name": "Donut Break", "stars": 1, "level": 0, "maxLevel": 30, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Nemugaki Fubuki", "age": "15", "birthday": "October 29", "height": "149 cm", "hobbies": "Lounging on the beach, eating shaved ice", "cv": "Mayu Sagara", "illustrator": "mimo", "quote": "Patrolling from under this parasol counts as duty, right?", "bio": "Fubuki assigned to summer beach patrol duty in her Valkyrie lifeguard swimsuit." }
+  },
+  {
+    "slug": "fuuka",
+    "name": "Fuuka",
+    "pinned": false,
+    "school": "Gehenna",
+    "club": "School Lunch Club",
+    "weaponType": "SMG",
+    "squad": "Special",
+    "role": "Healer",
+    "position": "Back",
+    "attackType": "Explosive",
+    "defenseType": "Heavy",
+    "baseRarity": 2,
+    "currentStars": 5,
+    "level": 50,
+    "maxLevel": 90,
+    "bondRank": 31,
+    "terrain": { "urban": "A", "outdoor": "A", "indoor": "B" },
+    "assets": { "avatar": "/images/students/fuuka/avatar.png", "portrait": "/images/students/fuuka/portrait.png" },
+    "stats": { "hp": 17155, "atk": 1589, "def": 88, "healing": 10510, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "School Lunch Time!", "level": 1, "maxLevel": 5, "cost": 5, "description": "Places a lunch pot that repositions and heals up to 4 allies." },
+      "basic": { "name": "Nutritious Meal", "level": 1, "maxLevel": 10, "upgraded": false, "description": "Periodically increases 2 allies’ DEF." },
+      "enhanced": { "name": "Chef’s Pride", "level": 4, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases Healing." },
+      "sub": { "name": "Warm Hospitality", "level": 1, "maxLevel": 10, "description": "Increases all allies’ Max HP." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 1, "level": 1, "bonusSummary": "Shoes Tier 1 bonus stats" },
+      { "slot": 2, "category": "Hairpin", "tier": 1, "level": 1, "bonusSummary": "Hairpin Tier 1 bonus stats" },
+      { "slot": 3, "category": "Necklace", "tier": 5, "level": 45, "bonusSummary": "Necklace Tier 5 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "School Lunch Club Carbine", "stars": 4, "level": 30, "maxLevel": 60, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Aikiyo Fuuka", "age": "16", "birthday": "April 30", "height": "159 cm", "hobbies": "Cooking, grocery shopping", "cv": "Ai Fairouz", "illustrator": "mimo", "quote": "Make sure you eat a proper meal today, Sensei!", "bio": "The hardworking head chef of Gehenna’s School Lunch Club." }
+  },
+  {
+    "slug": "fuuka-new-year",
+    "name": "Fuuka",
+    "variant": "New Year",
+    "pinned": true,
+    "school": "Gehenna",
+    "club": "School Lunch Club",
+    "weaponType": "SMG",
+    "squad": "Special",
+    "role": "Support",
+    "position": "Back",
+    "attackType": "Piercing",
+    "defenseType": "Special",
+    "baseRarity": 3,
+    "currentStars": 5,
+    "level": 90,
+    "maxLevel": 90,
+    "bondRank": 23,
+    "terrain": { "urban": "B", "outdoor": "D", "indoor": "S" },
+    "assets": { "avatar": "/images/students/fuuka-new-year/avatar.png", "portrait": "/images/students/fuuka-new-year/portrait.png" },
+    "stats": { "hp": 58046, "atk": 6617, "def": 419, "healing": 12360, "accuracy": 700, "evasion": 800, "crit": 220, "critDmg": 20000, "stability": 1350, "range": 750, "costRecovery": 700, "ccPower": 100, "ccResistance": 100 },
+    "skills": {
+      "ex": { "name": "New Year’s Osechi", "level": 5, "maxLevel": 5, "cost": 2, "description": "Halves the Skill Cost of 1 ally’s next EX Skill and boosts their CRIT DMG." },
+      "basic": { "name": "Warm Zoni", "level": 10, "maxLevel": 10, "upgraded": false, "description": "Every 30s, grants a shield to the ally with the lowest HP." },
+      "enhanced": { "name": "Festive Preparation", "level": 10, "maxLevel": 10, "upgraded": true, "upgradeSource": "UE2", "description": "Increases Healing." },
+      "sub": { "name": "Chef’s Blessing", "level": 10, "maxLevel": 10, "description": "Increases all allies’ ATK." }
+    },
+    "equipment": [
+      { "slot": 1, "category": "Shoes", "tier": 10, "level": 70, "bonusSummary": "Shoes Tier 10 bonus stats" },
+      { "slot": 2, "category": "Badge", "tier": 10, "level": 70, "bonusSummary": "Badge Tier 10 bonus stats" },
+      { "slot": 3, "category": "Charm", "tier": 10, "level": 70, "bonusSummary": "Charm Tier 10 bonus stats" }
+    ],
+    "uniqueWeapon": { "unlocked": true, "name": "School Lunch Club Carbine", "stars": 2, "level": 40, "maxLevel": 40, "ue2Effect": "Enhances Enhanced Skill upon reaching Unique Weapon ★2." },
+    "profile": { "fullName": "Aikiyo Fuuka", "age": "16", "birthday": "April 30", "height": "159 cm", "hobbies": "Preparing osechi, visiting shrines", "cv": "Ai Fairouz", "illustrator": "mimo", "quote": "Happy New Year, Sensei! Please enjoy my homemade osechi!", "bio": "Fuuka in her festive New Year kimono—one of Kivotos’s strongest 2-cost EX-halving and CRIT DMG supports." }
+  }
+]
