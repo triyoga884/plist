@@ -19,13 +19,6 @@ A static, client-side **Blue Archive Global (`BA EN`)** student roster and showc
 - **Current Range:** `Airi (Band)` → `Juri (Part-Timer)`
 - **Latest Student Recorded:** **Juri (Part-Timer)** *(Next batch: letter **K** onward)*
 
-### Recent Updates
-- **2026-12-23** — Added simplified JSON export (`public/data/students-simple.json`) with `name`, `isLimited`, and `currentStars`.
-- **2026-12-23** — Imported **43 new students** (`Hanae` → `Juri (Part-Timer)`) from Google Drive with official Blue Archive Wiki artwork (`82` total, `18` Limited).
-- **2026-12-23** — Added wiki-verified `isLimited` flag, prismatic shimmer border/badge effect, and **`Limited`** homepage filter.
-- **2026-12-23** — Imported **16 students** (`Cherino` → `Fuuka (New Year)`), added full `public/data/students.json` export, and configured `netlify.toml`.
-- **2026-12-17** — Initialized project, revamped Student Detail UI to match Blue Archive's in-game layout, added Light/Dark theme toggle, and imported first **23 students** (`Airi (Band)` + `Akane` → `Azusa (Swimsuit)`).
-
 ---
 
 ## Features
@@ -39,10 +32,3 @@ A static, client-side **Blue Archive Global (`BA EN`)** student roster and showc
   - Keyboard navigation (`←` / `→` to cycle students, `Esc` to return to roster or close modal).
 - **Light & Dark Theme**: System preference detection with manual Sun/Moon toggle persisted to `localStorage`.
 - **Static JSON Exports**: Full roster at `/data/students.json` and simplified summary at `/data/students-simple.json`.
-
----
-
-## Branching & Deployment Workflow
-
-- **`dev`**: Active development branch for all roster additions, UI tweaks, and data updates.
-- **`master`**: Production branch connected to Netlify—only updated when merging `dev` → `master` for release.
