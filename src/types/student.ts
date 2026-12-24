@@ -23,6 +23,8 @@ export type SchoolName =
   | 'SRT'
   | 'Highlander'
   | 'Wildhunt'
+  | 'Odyssey'
+  | 'Tokiwadai'
   | 'ETC';
 
 export interface StudentStats {
