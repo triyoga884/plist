@@ -27,22 +27,6 @@ export type SchoolName =
   | 'Tokiwadai'
   | 'ETC';
 
-export interface StudentStats {
-  hp: number;
-  atk: number;
-  def: number;
-  healing: number;
-  accuracy: number;
-  evasion: number;
-  crit: number;
-  critDmg: number;
-  stability: number;
-  range: number;
-  costRecovery: number;
-  ccPower: number;
-  ccResistance: number;
-}
-
 export interface StudentSkill {
   name: string;
   level: number;
@@ -123,7 +107,6 @@ export interface Student {
     avatar: string;
     portrait: string;
   };
-  stats: StudentStats;
   skills: {
     ex: StudentSkill;
     basic: StudentSkill;

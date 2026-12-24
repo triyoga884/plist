@@ -19,7 +19,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 88,
     bondRank: 31,
     terrain: { urban: 'A', outdoor: 'B', indoor: 'A' },
-    stats: { hp: 40265, atk: 3757, def: 137, healing: 15475 },
     skills: {
       ex: { name: 'It’s Time for Treatment!', level: 5, cost: 4, desc: 'Continuously heals 1 ally over 20s.' },
       basic: { name: 'Brave Treatment', level: 7, desc: 'Periodically increases 1 ally’s DEF.' },
@@ -52,7 +51,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 1,
     bondRank: 15,
     terrain: { urban: 'B', outdoor: 'D', indoor: 'S' },
-    stats: { hp: 3192, atk: 255, def: 75, healing: 3562 },
     skills: {
       ex: { name: 'Christmas Present!', level: 1, cost: 5, desc: 'Continuously heals allies in a circular area over time.' },
       basic: { name: 'Holiday Cheer', level: 1, desc: 'Periodically heals an ally.' },
@@ -84,7 +82,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 28,
     terrain: { urban: 'A', outdoor: 'B', indoor: 'A' },
-    stats: { hp: 47871, atk: 4402, def: 138, healing: 16842 },
     skills: {
       ex: { name: 'Forbidden Play', level: 5, cost: 5, desc: 'Creates a wide circular healing zone that heals allies over 8s.' },
       basic: { name: 'Naughty Hint+', level: 7, desc: 'Periodically boosts 2 allies’ DEF.' },
@@ -120,7 +117,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 26,
     terrain: { urban: 'SS', outdoor: 'A', indoor: 'D' },
-    stats: { hp: 52801, atk: 7986, def: 109, healing: 5958 },
     skills: {
       ex: { name: 'Water Hose Splash', level: 5, cost: 2, desc: 'Deals massive wide-fan Sonic AoE DMG; can be cast rapidly using Water Gauge.' },
       basic: { name: 'Soaking Wet', level: 10, desc: 'Periodically deals Sonic DMG and lowers enemies’ DEF.' },
@@ -152,7 +148,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 1,
     bondRank: 26,
     terrain: { urban: 'A', outdoor: 'B', indoor: 'A' },
-    stats: { hp: 4450, atk: 911, def: 19, healing: 2547 },
     skills: {
       ex: { name: 'EMP Drone', level: 1, cost: 4, desc: 'Deals Explosive AoE DMG and inflicts Stun.' },
       basic: { name: 'Target Jamming', level: 1, desc: 'Periodically reduces 1 enemy’s ATK.' },
@@ -186,7 +181,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 19,
     terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
-    stats: { hp: 34586, atk: 2784, def: 108, healing: 4677 },
     skills: {
       ex: { name: 'Warm Campfire Meal', level: 5, cost: 2, desc: 'Significantly increases 1 ally’s ATK for 26s.' },
       basic: { name: 'Outdoor Gear Check', level: 10, desc: 'Periodically reduces 1 enemy’s ATK.' },
@@ -218,7 +212,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 81,
     bondRank: 27,
     terrain: { urban: 'B', outdoor: 'B', indoor: 'A' },
-    stats: { hp: 84312, atk: 2422, def: 2217, healing: 5233 },
     skills: {
       ex: { name: 'I’ll Blow Everything Away!', level: 3, cost: 4, desc: 'Charges forward and deals Explosive fan-shaped AoE DMG.' },
       basic: { name: 'Sorry for Being Weak', level: 5, desc: 'Periodically boosts own DEF.' },
@@ -251,7 +244,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 1,
     bondRank: 9,
     terrain: { urban: 'C', outdoor: 'S', indoor: 'C' },
-    stats: { hp: 3869, atk: 328, def: 60, healing: 2067 },
     skills: {
       ex: { name: 'New Year Misfortune', level: 1, cost: 2, desc: 'Lowers 1 enemy’s CRIT RES and CRIT DMG RES.' },
       basic: { name: 'Shrine Offering', level: 1, desc: 'Periodically lowers enemy ATK.' },
@@ -283,7 +275,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 32,
     terrain: { urban: 'SS', outdoor: 'D', indoor: 'B' },
-    stats: { hp: 42899, atk: 9336, def: 106, healing: 6027 },
     skills: {
       ex: { name: 'Piercing Elegance', level: 5, cost: 3, desc: 'Fires a piercing Mystic shot in a straight line.' },
       basic: { name: 'Gourmet’s Eye', level: 10, desc: 'Periodically deals Mystic DMG to 1 enemy.' },
@@ -316,7 +307,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 1,
     bondRank: 17,
     terrain: { urban: 'S', outdoor: 'B', indoor: 'D' },
-    stats: { hp: 3866, atk: 502, def: 95, healing: 3279 },
     skills: {
       ex: { name: 'Sports Festival Refreshment', level: 1, cost: 4, desc: 'Repositions up to 4 allies and heals them.' },
       basic: { name: 'Hydration Break', level: 1, desc: 'Periodically heals an ally.' },
@@ -349,7 +339,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 35,
     bondRank: 28,
     terrain: { urban: 'A', outdoor: 'A', indoor: 'B' },
-    stats: { hp: 15279, atk: 3427, def: 54, healing: 3401 },
     skills: {
       ex: { name: 'Armor-Piercing Shot', level: 3, cost: 5, desc: 'Deals heavy single-target Piercing DMG.' },
       basic: { name: 'Swift Reload', level: 4, desc: 'Instantly reloads and boosts CRIT DMG after defeating an enemy.' },
@@ -384,7 +373,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 13,
     terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
-    stats: { hp: 30733, atk: 6783, def: 104, healing: 5327 },
     skills: {
       ex: { name: 'Seaside Volley', level: 3, cost: 4, desc: 'Deals high Piercing DMG to enemies in a targeted area.' },
       basic: { name: 'Oceanic Aim', level: 7, desc: 'Periodically boosts own CRIT and deals Piercing DMG.' },
@@ -417,7 +405,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 26,
     terrain: { urban: 'B', outdoor: 'A', indoor: 'A' },
-    stats: { hp: 34836, atk: 7623, def: 108, healing: 5737 },
     skills: {
       ex: { name: 'Full-Power Throw', level: 5, cost: 3, desc: 'Deals massive Mystic DMG to 1 enemy, consuming extra cost for huge bonus DMG.' },
       basic: { name: 'Warm-Up Stretch', level: 10, desc: 'Periodically increases own CRIT.' },
@@ -449,7 +436,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 87,
     bondRank: 23,
     terrain: { urban: 'S', outdoor: 'B', indoor: 'B' },
-    stats: { hp: 27523, atk: 5270, def: 425, healing: 6508 },
     skills: {
       ex: { name: 'Barrage Fire', level: 5, cost: 4, desc: 'Fires 5 overlapping Explosive mortar circles dealing heavy AoE DMG.' },
       basic: { name: 'Artillery Support', level: 7, desc: 'Periodically fires an Explosive mortar shell at the lowest-HP enemy.' },
@@ -483,7 +469,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 60,
     bondRank: 22,
     terrain: { urban: 'B', outdoor: 'C', indoor: 'A' },
-    stats: { hp: 13963, atk: 6268, def: 300, healing: 4194 },
     skills: {
       ex: { name: 'Cheerful Barrage', level: 1, cost: 6, desc: 'Deals massive wide-area Explosive DMG and Burn DoT.' },
       basic: { name: 'Pom-Pom Cheer', level: 1, desc: 'Periodically boosts own CRIT.' },
@@ -515,7 +500,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 26,
     terrain: { urban: 'D', outdoor: 'SS', indoor: 'B' },
-    stats: { hp: 45605, atk: 5246, def: 110, healing: 7923 },
     skills: {
       ex: { name: 'Help Me, Peroro-sama!', level: 5, cost: 5, desc: 'Summons a Peroro doll that deals Piercing AoE DMG and taunts enemies.' },
       basic: { name: 'Peroro’s Encouragement', level: 7, desc: 'Periodically reduces 1 enemy’s Accuracy.' },
@@ -548,7 +532,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 35,
     bondRank: 24,
     terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
-    stats: { hp: 11521, atk: 2716, def: 52, healing: 4359 },
     skills: {
       ex: { name: 'Crusader-chan, Deploy!', level: 1, cost: 10, desc: 'Summons the Crusader tank to fire devastating Piercing shells.' },
       basic: { name: 'Main Cannon Fire+', level: 1, desc: 'Tank periodically fires high-damage Piercing shells.' },
@@ -583,7 +566,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 17,
     terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
-    stats: { hp: 35059, atk: 4362, def: 88, healing: 4369 },
     skills: {
       ex: { name: 'Express Departure!', level: 5, cost: 2, desc: 'Significantly increases 1 ally’s Sonic Effectiveness and reduces EX Cost.' },
       basic: { name: 'Twin Coordination', level: 10, desc: 'Periodically boosts ally ATK.' },
@@ -615,7 +597,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 29,
     terrain: { urban: 'S', outdoor: 'B', indoor: 'D' },
-    stats: { hp: 62188, atk: 5122, def: 599, healing: 6883 },
     skills: {
       ex: { name: 'I’ll Show You Something Special', level: 5, cost: 3, desc: 'Massively increases 1 ally’s ATK by +105% for 13s.' },
       basic: { name: 'Weakness Analysis', level: 10, desc: 'Periodically lowers 1 enemy’s Evasion.' },
@@ -649,7 +630,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 12,
     terrain: { urban: 'B', outdoor: 'D', indoor: 'S' },
-    stats: { hp: 44884, atk: 5282, def: 517, healing: 9102 },
     skills: {
       ex: { name: 'Tactical Override', level: 5, cost: 4, desc: 'Deploys armored tactical support providing team buffs and Piercing fire.' },
       basic: { name: 'Precision Telemetry', level: 10, desc: 'Periodically buffs ally CRIT DMG.' },
@@ -681,7 +661,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 30,
     terrain: { urban: 'SS', outdoor: 'C', indoor: 'C' },
-    stats: { hp: 41603, atk: 6702, def: 440, healing: 5639 },
     skills: {
       ex: { name: 'Ishbosheth', level: 5, cost: 7, desc: 'Unleashes a wide fan-shaped Explosive barrage dealing massive AoE DMG.' },
       basic: { name: 'Reload & Fire+', level: 10, desc: 'Instantly reloads and boosts own ATK.' },
@@ -717,7 +696,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 24,
     terrain: { urban: 'D', outdoor: 'A', indoor: 'SS' },
-    stats: { hp: 58573, atk: 9468, def: 377, healing: 5763 },
     skills: {
       ex: { name: 'Opening: Overture', level: 5, cost: 6, desc: 'Enters focus stance and fires 3 devastating piercing Explosive beams.' },
       basic: { name: 'Elegant Harmony', level: 10, desc: 'Periodically boosts own Explosive Effectiveness and ATK.' },
@@ -752,7 +730,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 31,
     terrain: { urban: 'B', outdoor: 'SS', indoor: 'D' },
-    stats: { hp: 44258, atk: 9997, def: 429, healing: 5798 },
     skills: {
       ex: { name: 'Summer Blitz', level: 5, cost: 3, desc: 'Deals Explosive DMG to up to 5 enemies in a fan area and stuns them.' },
       basic: { name: 'Beachside Discipline+', level: 10, desc: 'Periodically deals Explosive DMG and boosts CRIT.' },
@@ -785,7 +762,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 27,
     terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
-    stats: { hp: 41564, atk: 5692, def: 108, healing: 5728 },
     skills: {
       ex: { name: 'Righteous Judgement', level: 5, cost: 6, desc: 'Fires 5 overlapping Mystic grenade explosions in an arc.' },
       basic: { name: 'Clumsy Effort', level: 7, desc: 'Periodically boosts own ATK.' },
@@ -818,7 +794,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 1,
     bondRank: 10,
     terrain: { urban: 'B', outdoor: 'D', indoor: 'S' },
-    stats: { hp: 3331, atk: 441, def: 18, healing: 2654 },
     skills: {
       ex: { name: 'It Hurts...!', level: 1, cost: 3, desc: 'Deals Explosive DMG to 1 enemy and reduces their DEF.' },
       basic: { name: 'Covering Shot', level: 1, desc: 'Periodically deals Explosive DMG.' },
@@ -850,7 +825,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 28,
     terrain: { urban: 'D', outdoor: 'SS', indoor: 'B' },
-    stats: { hp: 100014, atk: 4249, def: 2639, healing: 6722 },
     skills: {
       ex: { name: 'Tactical Suppression', level: 5, cost: 4, desc: 'Advances forward firing Piercing shotgun blasts and stunning enemies.' },
       basic: { name: 'Emergency First Aid', level: 10, desc: 'Recovers HP continuously when dropping below 30% HP.' },
@@ -886,7 +860,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 19,
     terrain: { urban: 'A', outdoor: 'SS', indoor: 'D' },
-    stats: { hp: 103804, atk: 3263, def: 2762, healing: 4538 },
     skills: {
       ex: { name: 'Tactical Mode Switch', level: 5, cost: 4, desc: 'Deploys tactical shield stance or switches to overwhelming Mystic offense.' },
       basic: { name: 'Horus Aegis', level: 10, desc: 'Periodically boosts own DEF and generates a shield.' },
@@ -921,7 +894,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 29,
     terrain: { urban: 'SS', outdoor: 'A', indoor: 'D' },
-    stats: { hp: 79431, atk: 4732, def: 2452, healing: 7132 },
     skills: {
       ex: { name: 'Hot Beach', level: 5, cost: 5, desc: 'Creates a 50s zone granting allies +38.5% ATK and +99% Explosive Effectiveness.' },
       basic: { name: 'Wait, Take This!', level: 10, desc: 'Periodically deals Explosive DMG and heals self.' },
@@ -953,7 +925,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 23,
     terrain: { urban: 'C', outdoor: 'B', indoor: 'A' },
-    stats: { hp: 34386, atk: 4945, def: 103, healing: 8454 },
     skills: {
       ex: { name: 'Ibuki’s Drawing!', level: 5, cost: 3, desc: 'Increases ATK of all allies in a wide circular area.' },
       basic: { name: 'Pudding Time', level: 7, desc: 'Periodically reduces 1 enemy’s ATK.' },
@@ -987,7 +958,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 20,
     terrain: { urban: 'S', outdoor: 'A', indoor: 'D' },
-    stats: { hp: 63295, atk: 4718, def: 585, healing: 8313 },
     skills: {
       ex: { name: 'Summer Splash Cheer', level: 5, cost: 3, desc: 'Greatly buffs allies’ Explosive offensive stats.' },
       basic: { name: 'Sandcastle Fun', level: 10, desc: 'Periodically shields an ally.' },
@@ -1019,7 +989,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 87,
     bondRank: 22,
     terrain: { urban: 'S', outdoor: 'B', indoor: 'D' },
-    stats: { hp: 36863, atk: 5107, def: 105, healing: 5021 },
     skills: {
       ex: { name: 'Everyone, Focus Fire!', level: 5, cost: 6, desc: 'Calls Justice Task Force mob-chans to deal wide Sonic AoE DMG.' },
       basic: { name: 'Friendly Support', level: 10, desc: 'Periodically increases own CRIT.' },
@@ -1052,7 +1021,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 60,
     bondRank: 16,
     terrain: { urban: 'A', outdoor: 'B', indoor: 'C' },
-    stats: { hp: 26118, atk: 2867, def: 1604, healing: 4682 },
     skills: {
       ex: { name: 'Seaside Backup', level: 2, cost: 3, desc: 'Supports allies with Sonic buffs and defensive utility.' },
       basic: { name: 'Cool Breeze', level: 4, desc: 'Periodically boosts ally stats.' },
@@ -1084,7 +1052,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 31,
     terrain: { urban: 'C', outdoor: 'C', indoor: 'SS' },
-    stats: { hp: 47082, atk: 7517, def: 113, healing: 5497 },
     skills: {
       ex: { name: 'Crack Shot', level: 5, cost: 3, desc: 'Fires 3 devastating Piercing shots with cone splash DMG behind the target.' },
       basic: { name: 'Wanted!', level: 10, desc: 'Periodically fires a high-damage Piercing shot.' },
@@ -1116,7 +1083,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 30,
     terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
-    stats: { hp: 51109, atk: 6607, def: 110, healing: 7336 },
     skills: {
       ex: { name: 'Toramaru, Roll Out!', level: 5, cost: 8, desc: 'Summons the Tiger tank Toramaru for massive sustained Mystic AoE fire.' },
       basic: { name: 'Main Cannon Fire', level: 10, desc: 'Toramaru fires bouncing Mystic shells hitting multiple enemies.' },
@@ -1150,7 +1116,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 4,
     terrain: { urban: 'SS', outdoor: 'A', indoor: 'D' },
-    stats: { hp: 61211, atk: 7017, def: 94, healing: 5765 },
     skills: {
       ex: { name: 'Summer Salvo', level: 5, cost: 4, desc: 'Unleashes heavy urban Explosive DMG across the battlefield.' },
       basic: { name: 'Relaxed Aim', level: 10, desc: 'Periodically deals Explosive DMG and boosts ATK.' },
@@ -1182,7 +1147,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 22,
     terrain: { urban: 'S', outdoor: 'D', indoor: 'B' },
-    stats: { hp: 26512, atk: 3592, def: 448, healing: 4971 },
     skills: {
       ex: { name: 'Hamburger Time!', level: 1, cost: 3, desc: 'Eats a burger to recover HP and boost Attack Speed.' },
       basic: { name: 'Snack Break+', level: 10, desc: 'Periodically deals Explosive DMG with random bonus effects.' },
@@ -1216,7 +1180,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 60,
     bondRank: 26,
     terrain: { urban: 'B', outdoor: 'A', indoor: 'C' },
-    stats: { hp: 18256, atk: 2882, def: 305, healing: 4842 },
     skills: {
       ex: { name: 'Coconut Toss', level: 1, cost: 4, desc: 'Throws a bouncing coconut dealing Explosive DMG and stunning enemies.' },
       basic: { name: 'Beach Snack', level: 1, desc: 'Periodically boosts ally Attack Speed.' },
@@ -1249,7 +1212,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 87,
     bondRank: 34,
     terrain: { urban: 'SS', outdoor: 'B', indoor: 'D' },
-    stats: { hp: 63188, atk: 4231, def: 121, healing: 5468 },
     skills: {
       ex: { name: 'Here I Come, Lord!', level: 5, cost: 3, desc: 'Teleports to target location and boosts Attack Speed for 30s.' },
       basic: { name: 'Exploding Shuriken', level: 10, desc: 'Every 6 Normal Attacks, throws an exploding Mystic shuriken.' },
@@ -1284,7 +1246,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 28,
     terrain: { urban: 'D', outdoor: 'B', indoor: 'SS' },
-    stats: { hp: 65066, atk: 4859, def: 117, healing: 5952 },
     skills: {
       ex: { name: 'Izuna-ryu Bubble Art!', level: 5, cost: 2, desc: 'Deals Mystic DMG to 1 enemy and applies Focus Fire for 30s.' },
       basic: { name: 'Water Shuriken', level: 10, desc: 'Every 6 attacks, deals Mystic DMG and lowers enemy CRIT DMG RES.' },
@@ -1316,7 +1277,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 90,
     bondRank: 29,
     terrain: { urban: 'B', outdoor: 'A', indoor: 'A' },
-    stats: { hp: 48979, atk: 8029, def: 110, healing: 5624 },
     skills: {
       ex: { name: 'I’m Hungry!!', level: 5, cost: 5, desc: 'Fires a piercing laser in a straight line (cost reduced with Bond Gear T2).' },
       basic: { name: 'Don’t Drop My Food!+', level: 7, desc: 'Grants temporary Invincibility when HP drops below 20%.' },
@@ -1350,7 +1310,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 40,
     bondRank: 22,
     terrain: { urban: 'B', outdoor: 'B', indoor: 'B' },
-    stats: { hp: 13733, atk: 2185, def: 58, healing: 3307 },
     skills: {
       ex: { name: 'New Year Feast', level: 1, cost: 2, desc: 'Deals Mystic AoE DMG in a circular area for just 2 cost.' },
       basic: { name: 'Lucky Mochi', level: 1, desc: 'Periodically boosts own Attack Speed.' },
@@ -1382,7 +1341,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 1,
     bondRank: 29,
     terrain: { urban: 'B', outdoor: 'B', indoor: 'A' },
-    stats: { hp: 3915, atk: 398, def: 118, healing: 2528 },
     skills: {
       ex: { name: 'Pan-chan, Go!', level: 1, cost: 3, desc: 'Summons Pan-chan to taunt nearby enemies and deal Explosive DMG.' },
       basic: { name: 'Mysterious Dish', level: 1, desc: 'Periodically inflicts Poison DoT on an enemy.' },
@@ -1415,7 +1373,6 @@ export const driveStudentsBatch3: Student[] = [
     level: 65,
     bondRank: 4,
     terrain: { urban: 'B', outdoor: 'S', indoor: 'D' },
-    stats: { hp: 35321, atk: 1897, def: 699, healing: 3278 },
     skills: {
       ex: { name: 'Part-Time Rush', level: 1, cost: 4, desc: 'Gains a protective shield and taunts enemies in front.' },
       basic: { name: 'Service with a Smile', level: 1, desc: 'Periodically recovers own HP.' },

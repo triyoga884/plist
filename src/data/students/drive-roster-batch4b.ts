@@ -5,7 +5,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mari-pop-idol', name: 'Mari', variant: 'Pop Idol', pinned: true, isLimited: true, school: 'Trinity', club: 'Sisterhood', weaponType: 'HG', weaponName: 'Piety',
     squad: 'Striker', role: 'Healer', position: 'Middle', attackType: 'Explosive', defenseType: 'Heavy', baseRarity: 3, currentStars: 5, level: 90, bondRank: 19,
-    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' }, stats: { hp: 60679, atk: 5330, def: 112, healing: 16446 },
+    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
     skills: { ex: { name: 'Idol’s Blessing', level: 5, cost: 2, desc: 'Massively heals 1 ally (with overheal!) and boosts Fan Service stacks.' }, basic: { name: 'Stage Encore', level: 10, desc: 'Periodically heals allies and grants ATK buff.' }, enhanced: { name: 'Shining Idol', level: 10, desc: 'Increases Healing.' }, sub: { name: 'Pure Melody', level: 10, desc: 'Reduces EX Cost when Fan Service stacks peak.' } },
     equipment: [{ category: 'Shoes', tier: 10, level: 70 }, { category: 'Hairpin', tier: 10, level: 70 }, { category: 'Charm', tier: 10, level: 70 }],
     ue: { unlocked: true, stars: 2, level: 40, maxLevel: 40 },
@@ -14,7 +14,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mari-track', name: 'Mari', variant: 'Track', pinned: true, isLimited: true, school: 'Trinity', club: 'Sisterhood', weaponType: 'HG', weaponName: 'Piety',
     squad: 'Striker', role: 'Healer', position: 'Middle', attackType: 'Mystic', defenseType: 'Special', baseRarity: 3, currentStars: 5, level: 85, bondRank: 29,
-    terrain: { urban: 'B', outdoor: 'D', indoor: 'S' }, stats: { hp: 44296, atk: 2447, def: 118, healing: 13956 },
+    terrain: { urban: 'B', outdoor: 'D', indoor: 'S' },
     skills: { ex: { name: 'Hydration Support', level: 5, cost: 2, desc: 'Heals all allies in a tight radius around self for massive HP.' }, basic: { name: 'Encouraging Smile', level: 10, desc: 'Periodically boosts 1 ally’s DEF.' }, enhanced: { name: 'Festival Spirit', level: 10, desc: 'Increases Healing.' }, sub: { name: 'Gentle Care', level: 10, desc: 'Grants bonus healing to low-HP allies.' } },
     equipment: [{ category: 'Shoes', tier: 7, level: 55 }, { category: 'Hairpin', tier: 5, level: 45 }, { category: 'Necklace', tier: 5, level: 45 }],
     ue: { unlocked: true, stars: 2, level: 40, maxLevel: 40 },
@@ -23,7 +23,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'marina', name: 'Marina', school: 'Red Winter', club: 'Red Winter Office', weaponType: 'SMG', weaponName: 'Security Chief’s Pride',
     squad: 'Striker', role: 'Tank', position: 'Front', attackType: 'Piercing', defenseType: 'Light', baseRarity: 3, currentStars: 3, level: 85, bondRank: 20,
-    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' }, stats: { hp: 80218, atk: 2214, def: 142, healing: 4858 },
+    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
     skills: { ex: { name: 'Forward Charge!', level: 5, cost: 3, desc: 'Charges forward dealing multi-hit Piercing cone DMG and knockback.' }, basic: { name: 'Immortal Resolve', level: 7, desc: 'Grants 22s Immortality when dropping below 20% HP!' }, enhanced: { name: 'Security Chief', level: 7, desc: 'Increases Evasion.' }, sub: { name: 'Iron Discipline', level: 7, desc: 'Reduces enemy Healing Received.' } },
     equipment: [{ category: 'Shoes', tier: 8, level: 60 }, { category: 'Badge', tier: 8, level: 60 }, { category: 'Charm', tier: 7, level: 55 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -32,7 +32,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'marina-qipao', name: 'Marina', variant: 'Qipao', school: 'Red Winter', club: 'Red Winter Office', weaponType: 'SMG', weaponName: 'Security Chief’s Pride',
     squad: 'Striker', role: 'Dealer', position: 'Front', attackType: 'Piercing', defenseType: 'Heavy', baseRarity: 3, currentStars: 3, level: 70, bondRank: 17,
-    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' }, stats: { hp: 36919, atk: 3362, def: 74, healing: 4161 },
+    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
     skills: { ex: { name: 'Secret Exchange', level: 3, cost: 3, desc: 'Deals sustained Piercing DoT to 1 enemy.' }, basic: { name: 'Shanhaijing Visit', level: 7, desc: 'Periodically deals Piercing DMG.' }, enhanced: { name: 'Diplomatic Poise', level: 7, desc: 'Increases ATK.' }, sub: { name: 'Hidden Blade', level: 7, desc: 'Boosts DoT damage output.' } },
     equipment: [{ category: 'Gloves', tier: 7, level: 55 }, { category: 'Hairpin', tier: 7, level: 55 }, { category: 'Watch', tier: 7, level: 55 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -41,7 +41,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mashiro', name: 'Mashiro', school: 'Trinity', club: 'Justice Task Force', weaponType: 'SR', weaponName: 'Justice’s Rifle',
     squad: 'Special', role: 'Dealer', position: 'Back', attackType: 'Explosive', defenseType: 'Heavy', baseRarity: 3, currentStars: 5, level: 60, bondRank: 28,
-    terrain: { urban: 'B', outdoor: 'SS', indoor: 'D' }, stats: { hp: 21894, atk: 3946, def: 80, healing: 5289 },
+    terrain: { urban: 'B', outdoor: 'SS', indoor: 'D' },
     skills: { ex: { name: 'Justice Executed', level: 2, cost: 3, desc: 'Deals Explosive DMG to 1 enemy with a chance for huge bonus DMG.' }, basic: { name: 'Sniper’s Calm', level: 1, desc: 'Periodically deals Explosive DMG.' }, enhanced: { name: 'Justice’s Aim', level: 1, desc: 'Increases CRIT.' }, sub: { name: 'Long-Range Support', level: 5, desc: 'Increases all allies’ Accuracy.' } },
     equipment: [{ category: 'Hat', tier: 3, level: 30 }, { category: 'Hairpin', tier: 3, level: 30 }, { category: 'Watch', tier: 5, level: 45 }],
     ue: { unlocked: true, stars: 3, level: 1, maxLevel: 50 }, bondGear: { unlocked: true, tier: 1, name: 'Justice Scope' },
@@ -50,7 +50,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mashiro-swimsuit', name: 'Mashiro', variant: 'Swimsuit', pinned: true, isLimited: true, school: 'Trinity', club: 'Justice Task Force', weaponType: 'SR', weaponName: 'Justice’s Rifle',
     squad: 'Special', role: 'Dealer', position: 'Back', attackType: 'Mystic', defenseType: 'Light', baseRarity: 3, currentStars: 5, level: 90, bondRank: 33,
-    terrain: { urban: 'B', outdoor: 'SS', indoor: 'D' }, stats: { hp: 37075, atk: 8050, def: 96, healing: 8437 },
+    terrain: { urban: 'B', outdoor: 'SS', indoor: 'D' },
     skills: { ex: { name: 'Seaside Justice', level: 5, cost: 4, desc: 'Lowers 1 enemy’s Evasion and deals massive Mystic burst DMG.' }, basic: { name: 'Ocean Snipe', level: 10, desc: 'Periodically deals Mystic DMG.' }, enhanced: { name: 'Summer Focus', level: 10, desc: 'Increases CRIT DMG.' }, sub: { name: 'Tactical Precision', level: 10, desc: 'Increases all allies’ Accuracy.' } },
     equipment: [{ category: 'Hat', tier: 9, level: 65 }, { category: 'Hairpin', tier: 9, level: 65 }, { category: 'Watch', tier: 9, level: 65 }],
     ue: { unlocked: true, stars: 3, level: 50, maxLevel: 50 },
@@ -59,7 +59,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'megu', name: 'Megu', school: 'Gehenna', club: 'Hot Springs Department', weaponType: 'FT', weaponName: 'Hot Spring Burner',
     squad: 'Striker', role: 'Dealer', position: 'Front', attackType: 'Explosive', defenseType: 'Special', baseRarity: 3, currentStars: 3, level: 60, bondRank: 20,
-    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' }, stats: { hp: 23558, atk: 1678, def: 1507, healing: 3766 },
+    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
     skills: { ex: { name: 'Boiling Burst!', level: 3, cost: 5, desc: 'Unleashes a wide flamethrower cone dealing Explosive AoE DMG.' }, basic: { name: 'Steam Heat', level: 4, desc: 'Periodically boosts own ATK and recovers HP.' }, enhanced: { name: 'Hot-Blooded', level: 4, desc: 'Increases Max HP.' }, sub: { name: 'Searing Flame', level: 4, desc: 'Deals extra cone DMG on Normal Attacks.' } },
     equipment: [{ category: 'Gloves', tier: 4, level: 40 }, { category: 'Bag', tier: 4, level: 40 }, { category: 'Watch', tier: 1, level: 10 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -68,7 +68,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'meru', name: 'Meru', school: 'Red Winter', club: 'Knowledge Liberation Front', weaponType: 'HG', weaponName: 'Pen & Paper',
     squad: 'Striker', role: 'Dealer', position: 'Middle', attackType: 'Piercing', defenseType: 'Light', baseRarity: 3, currentStars: 3, level: 60, bondRank: 20,
-    terrain: { urban: 'B', outdoor: 'S', indoor: 'D' }, stats: { hp: 17834, atk: 3494, def: 73, healing: 3897 },
+    terrain: { urban: 'B', outdoor: 'S', indoor: 'D' },
     skills: { ex: { name: 'Deadline Rush!', level: 1, cost: 4, desc: 'Applies Weakness Detection and deals Piercing DMG.' }, basic: { name: 'Plot Twist', level: 1, desc: 'Periodically deals Piercing DMG.' }, enhanced: { name: 'Doujin Spirit', level: 1, desc: 'Increases ATK.' }, sub: { name: 'Creative Inspiration', level: 1, desc: 'Adds bonus DMG when allies hit marked targets.' } },
     equipment: [{ category: 'Shoes', tier: 1, level: 1 }, { category: 'Hairpin', tier: 1, level: 1 }, { category: 'Watch', tier: 1, level: 1 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -77,7 +77,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'michiru', name: 'Michiru', school: 'Hyakkiyako', club: 'Ninjutsu Research Club', weaponType: 'SG', weaponName: 'Michiru-ryu Shotgun',
     squad: 'Striker', role: 'Dealer', position: 'Front', attackType: 'Mystic', defenseType: 'Light', baseRarity: 1, currentStars: 5, level: 60, bondRank: 28,
-    terrain: { urban: 'B', outdoor: 'B', indoor: 'B' }, stats: { hp: 28941, atk: 3631, def: 471, healing: 4486 },
+    terrain: { urban: 'B', outdoor: 'B', indoor: 'B' },
     skills: { ex: { name: 'Michiru-ryu Firework Art!', level: 3, cost: 5, desc: 'Fires a Mystic firework dealing single-target burst and Burn DoT.' }, basic: { name: 'Smoke Bomb', level: 4, desc: 'Periodically boosts own Mystic Effectiveness.' }, enhanced: { name: 'Club President', level: 4, desc: 'Increases ATK.' }, sub: { name: 'Ninjutsu Channel', level: 4, desc: 'Boosts CRIT DMG when paired with Ninjutsu allies.' } },
     equipment: [{ category: 'Hat', tier: 4, level: 40 }, { category: 'Hairpin', tier: 4, level: 40 }, { category: 'Watch', tier: 4, level: 40 }],
     ue: { unlocked: true, stars: 2, level: 1, maxLevel: 40 }, bondGear: { unlocked: true, tier: 1, name: 'Ninja Vlog Camera' },
@@ -86,7 +86,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'midori', name: 'Midori', school: 'Millennium', club: 'Game Development Department', weaponType: 'SR', weaponName: 'Fresh Inspiration',
     squad: 'Striker', role: 'Dealer', position: 'Back', attackType: 'Piercing', defenseType: 'Light', baseRarity: 3, currentStars: 5, level: 87, bondRank: 31,
-    terrain: { urban: 'B', outdoor: 'SS', indoor: 'D' }, stats: { hp: 37179, atk: 8669, def: 105, healing: 6516 },
+    terrain: { urban: 'B', outdoor: 'SS', indoor: 'D' },
     skills: { ex: { name: 'Drawing Passion', level: 5, cost: 3, desc: 'Fires 5 homing Piercing shots at enemies (adds Poison with Momoi).' }, basic: { name: 'Artistic Care', level: 10, desc: 'Periodically heals the lowest-HP ally.' }, enhanced: { name: 'Illustrator’s Eye', level: 10, desc: 'Increases CRIT.' }, sub: { name: 'Twin Synergy', level: 10, desc: 'Boosts Attack Speed (enhanced when Momoi is in squad).' } },
     equipment: [{ category: 'Gloves', tier: 8, level: 60 }, { category: 'Hairpin', tier: 7, level: 55 }, { category: 'Watch', tier: 8, level: 60 }],
     ue: { unlocked: true, stars: 4, level: 50, maxLevel: 60 }, bondGear: { unlocked: true, tier: 1, name: 'Stylus Pen' },
@@ -95,7 +95,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'midori-maid', name: 'Midori', variant: 'Maid', school: 'Millennium', club: 'Game Development Department', weaponType: 'SR', weaponName: 'Fresh Inspiration',
     squad: 'Striker', role: 'Dealer', position: 'Back', attackType: 'Sonic', defenseType: 'Light', baseRarity: 3, currentStars: 3, level: 1, bondRank: 17,
-    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' }, stats: { hp: 3488, atk: 456, def: 19, healing: 1650 },
+    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
     skills: { ex: { name: 'Maid’s Precision', level: 1, cost: 4, desc: 'Deals high single-target Sonic DMG.' }, basic: { name: 'Clean Canvas', level: 1, desc: 'Periodically boosts own CRIT DMG.' }, enhanced: { name: 'Diligent Maid', level: 1, desc: 'Increases ATK.' }, sub: { name: 'Twin Service', level: 1, desc: 'Boosts Sonic Effectiveness.' } },
     equipment: [{ category: 'Hat', tier: 0, level: 0 }, { category: 'Hairpin', tier: 0, level: 0 }, { category: 'Watch', tier: 0, level: 0 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -104,7 +104,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mika', name: 'Mika', pinned: true, isLimited: true, school: 'Trinity', club: 'Tea Party', weaponType: 'SMG', weaponName: 'Quis ut Deus',
     squad: 'Striker', role: 'Dealer', position: 'Front', attackType: 'Piercing', defenseType: 'Light', baseRarity: 3, currentStars: 5, level: 90, bondRank: 28,
-    terrain: { urban: 'D', outdoor: 'A', indoor: 'SS' }, stats: { hp: 91797, atk: 6675, def: 121, healing: 5749 },
+    terrain: { urban: 'D', outdoor: 'A', indoor: 'SS' },
     skills: { ex: { name: 'Kyrie Eleison', level: 5, cost: 6, desc: 'Deals colossal single-target Piercing DMG scaled by target’s remaining HP.' }, basic: { name: 'Star’s Call', level: 10, desc: 'Every 3 attacks, drops a star dealing heavy Piercing DMG.' }, enhanced: { name: 'Gloria Patri', level: 10, desc: 'Increases ATK.' }, sub: { name: 'Benedictio', level: 10, desc: 'ALL attacks are guaranteed Critical Hits and reduces incoming DMG by 24.2%!' } },
     equipment: [{ category: 'Hat', tier: 10, level: 70 }, { category: 'Badge', tier: 10, level: 70 }, { category: 'Watch', tier: 10, level: 70 }],
     ue: { unlocked: true, stars: 4, level: 60, maxLevel: 60 },
@@ -113,7 +113,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mika-swimsuit', name: 'Mika', variant: 'Swimsuit', isLimited: true, school: 'Trinity', club: 'Tea Party', weaponType: 'SMG', weaponName: 'Quis ut Deus',
     squad: 'Striker', role: 'Dealer', position: 'Front', attackType: 'Sonic', defenseType: 'Special', baseRarity: 3, currentStars: 5, level: 90, bondRank: 18,
-    terrain: { urban: 'SS', outdoor: 'A', indoor: 'D' }, stats: { hp: 59571, atk: 8231, def: 93, healing: 5820 },
+    terrain: { urban: 'SS', outdoor: 'A', indoor: 'D' },
     skills: { ex: { name: 'Summer Starlight', level: 5, cost: 5, desc: 'Unleashes devastating urban Sonic burst DMG.' }, basic: { name: 'Beachside Meteor', level: 10, desc: 'Periodically drops a Sonic star on 1 enemy.' }, enhanced: { name: 'Radiant Summer', level: 10, desc: 'Increases ATK and CRIT DMG.' }, sub: { name: 'Oceanic Blessing', level: 10, desc: 'Enhances Sonic burst and survivability.' } },
     equipment: [{ category: 'Hat', tier: 10, level: 70 }, { category: 'Hairpin', tier: 10, level: 70 }, { category: 'Watch', tier: 10, level: 70 }],
     ue: { unlocked: true, stars: 3, level: 50, maxLevel: 50 },
@@ -122,7 +122,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mimori', name: 'Mimori', school: 'Hyakkiyako', club: 'Inner Discipline Club', weaponType: 'HG', weaponName: 'Yamato Nadeshiko',
     squad: 'Striker', role: 'Support', position: 'Middle', attackType: 'Mystic', defenseType: 'Light', baseRarity: 3, currentStars: 5, level: 40, bondRank: 27,
-    terrain: { urban: 'SS', outdoor: 'D', indoor: 'B' }, stats: { hp: 17201, atk: 1036, def: 55, healing: 5566 },
+    terrain: { urban: 'SS', outdoor: 'D', indoor: 'B' },
     skills: { ex: { name: 'Graceful Step', level: 1, cost: 3, desc: 'Repositions up to 4 allies and increases their Attack Speed.' }, basic: { name: 'Gentle Smile+', level: 1, desc: 'Periodically heals nearby allies over time.' }, enhanced: { name: 'Refined Poise', level: 1, desc: 'Increases Max HP.' }, sub: { name: 'Inner Discipline', level: 1, desc: 'Boosts team DEF when activating EX Skill.' } },
     equipment: [{ category: 'Gloves', tier: 1, level: 1 }, { category: 'Bag', tier: 1, level: 1 }, { category: 'Necklace', tier: 1, level: 1 }],
     ue: { unlocked: true, stars: 4, level: 1, maxLevel: 60 }, bondGear: { unlocked: true, tier: 2, name: 'Floral Tea Set' },
@@ -131,7 +131,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mimori-swimsuit', name: 'Mimori', variant: 'Swimsuit', school: 'Hyakkiyako', club: 'Inner Discipline Club', weaponType: 'HG', weaponName: 'Yamato Nadeshiko',
     squad: 'Special', role: 'Support', position: 'Back', attackType: 'Mystic', defenseType: 'Special', baseRarity: 3, currentStars: 3, level: 1, bondRank: 18,
-    terrain: { urban: 'B', outdoor: 'D', indoor: 'S' }, stats: { hp: 4400, atk: 308, def: 94, healing: 2394 },
+    terrain: { urban: 'B', outdoor: 'D', indoor: 'S' },
     skills: { ex: { name: 'Seaside Parasol', level: 1, cost: 4, desc: 'Deploys cover and boosts nearby allies’ Attack Speed.' }, basic: { name: 'Summer Refreshment', level: 1, desc: 'Periodically shields an ally.' }, enhanced: { name: 'Graceful Vacation', level: 1, desc: 'Increases Max HP.' }, sub: { name: 'Cool Breeze', level: 1, desc: 'Increases all allies’ DEF.' } },
     equipment: [{ category: 'Shoes', tier: 0, level: 0 }, { category: 'Badge', tier: 0, level: 0 }, { category: 'Necklace', tier: 0, level: 0 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -140,7 +140,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mina', name: 'Mina', school: 'Shanhaijing', club: 'Genryumon', weaponType: 'HG', weaponName: 'Twin Dragons’ Oath',
     squad: 'Striker', role: 'Support', position: 'Middle', attackType: 'Explosive', defenseType: 'Heavy', baseRarity: 3, currentStars: 4, level: 90, bondRank: 22,
-    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' }, stats: { hp: 33434, atk: 2785, def: 92, healing: 5314 },
+    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
     skills: { ex: { name: 'Noir Action!', level: 5, cost: 3, desc: 'Deals Explosive DMG and applies 3 debuffs (ATK, DEF, Evasion down) for Gregorius.' }, basic: { name: 'Dual Wielding', level: 10, desc: 'Periodically lowers enemy Accuracy.' }, enhanced: { name: 'Action Movie Star', level: 7, desc: 'Increases Max HP.' }, sub: { name: 'Hardboiled Swagger', level: 10, desc: 'Extends debuff duration and survivability.' } },
     equipment: [{ category: 'Gloves', tier: 8, level: 60 }, { category: 'Hairpin', tier: 8, level: 60 }, { category: 'Charm', tier: 8, level: 60 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -149,7 +149,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mine', name: 'Mine', school: 'Trinity', club: 'Remedial Knights', weaponType: 'SG', weaponName: 'Relief & Conviction',
     squad: 'Striker', role: 'Tank', position: 'Front', attackType: 'Explosive', defenseType: 'Light', baseRarity: 3, currentStars: 4, level: 90, bondRank: 20,
-    terrain: { urban: 'B', outdoor: 'S', indoor: 'D' }, stats: { hp: 83090, atk: 3057, def: 2627, healing: 5535 },
+    terrain: { urban: 'B', outdoor: 'S', indoor: 'D' },
     skills: { ex: { name: 'Pride & Conviction', level: 5, cost: 4, desc: 'Leaps to target location, pulling enemies inward and slashing DEF & Evasion.' }, basic: { name: 'Knight’s Oath', level: 10, desc: 'Periodically heals self and deals Explosive AoE DMG.' }, enhanced: { name: 'Unwavering Relief', level: 10, desc: 'Increases Max HP.' }, sub: { name: 'Declaration of Relief', level: 10, desc: 'Applies additional debuffs on EX landing.' } },
     equipment: [{ category: 'Shoes', tier: 10, level: 70 }, { category: 'Bag', tier: 10, level: 70 }, { category: 'Charm', tier: 10, level: 70 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -158,7 +158,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mine-pop-idol', name: 'Mine', variant: 'Pop Idol', school: 'Trinity', club: 'Remedial Knights', weaponType: 'SG', weaponName: 'Relief & Conviction',
     squad: 'Striker', role: 'Tank', position: 'Front', attackType: 'Explosive', defenseType: 'Heavy', baseRarity: 1, currentStars: 5, level: 90, bondRank: 17,
-    terrain: { urban: 'B', outdoor: 'B', indoor: 'B' }, stats: { hp: 87839, atk: 5182, def: 2550, healing: 5298 },
+    terrain: { urban: 'B', outdoor: 'B', indoor: 'B' },
     skills: { ex: { name: 'Stage Reposition!', level: 5, cost: 3, desc: 'Repositions allies, grants a shield, and boosts Attack Speed.' }, basic: { name: 'Idol Relief', level: 7, desc: 'Periodically heals self.' }, enhanced: { name: 'Dazzling Captain', level: 10, desc: 'Increases Max HP and DEF.' }, sub: { name: 'Encore Shield', level: 7, desc: 'Boosts team durability.' } },
     equipment: [{ category: 'Shoes', tier: 9, level: 65 }, { category: 'Bag', tier: 10, level: 70 }, { category: 'Necklace', tier: 9, level: 65 }],
     ue: { unlocked: true, stars: 2, level: 40, maxLevel: 40 },
@@ -167,7 +167,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'minori', name: 'Minori', school: 'Red Winter', club: 'Labor Party', weaponType: 'AR', weaponName: 'Worker’s Hammer',
     squad: 'Special', role: 'Dealer', position: 'Back', attackType: 'Explosive', defenseType: 'Special', baseRarity: 3, currentStars: 4, level: 90, bondRank: 23,
-    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' }, stats: { hp: 33931, atk: 5710, def: 1962, healing: 5895 },
+    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
     skills: { ex: { name: 'We Demand Pudding!', level: 5, cost: 4, desc: 'Throws a massive Explosive pudding barrage (scales up to 7 cost for huge AoE).' }, basic: { name: 'Labor Union Rally', level: 10, desc: 'Periodically boosts Explosive Effectiveness.' }, enhanced: { name: 'Union Leader', level: 10, desc: 'Increases ATK.' }, sub: { name: 'Workers Unite!', level: 10, desc: 'Increases all allies’ ATK.' } },
     equipment: [{ category: 'Hat', tier: 9, level: 65 }, { category: 'Bag', tier: 9, level: 65 }, { category: 'Watch', tier: 9, level: 65 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -176,7 +176,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'misaka-mikoto', name: 'Misaka Mikoto', pinned: true, isLimited: true, school: 'Tokiwadai', club: 'Tokiwadai Middle School', weaponType: 'AR', weaponName: 'Railgun Coin',
     squad: 'Striker', role: 'Dealer', position: 'Middle', attackType: 'Piercing', defenseType: 'Heavy', baseRarity: 3, currentStars: 4, level: 60, bondRank: 21,
-    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' }, stats: { hp: 17549, atk: 2549, def: 76, healing: 4151 },
+    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
     skills: { ex: { name: 'Railgun', level: 3, cost: 3, desc: 'Fires an electromagnetic coin beam dealing piercing line DMG.' }, basic: { name: 'Lightning Spear', level: 4, desc: 'Periodically deals Piercing DMG.' }, enhanced: { name: 'Level 5 Electromaster', level: 4, desc: 'Increases CRIT.' }, sub: { name: 'Ace of Tokiwadai', level: 4, desc: 'Boosts ATK when casting EX Skill.' } },
     equipment: [{ category: 'Gloves', tier: 4, level: 40 }, { category: 'Hairpin', tier: 1, level: 10 }, { category: 'Watch', tier: 1, level: 10 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -185,7 +185,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'misaki', name: 'Misaki', school: 'Arius', club: 'Arius Squad', weaponType: 'RL', weaponName: 'Stinger of Despair',
     squad: 'Striker', role: 'Dealer', position: 'Back', attackType: 'Explosive', defenseType: 'Special', baseRarity: 3, currentStars: 4, level: 35, bondRank: 21,
-    terrain: { urban: 'B', outdoor: 'D', indoor: 'S' }, stats: { hp: 10625, atk: 6346, def: 53, healing: 3083 },
+    terrain: { urban: 'B', outdoor: 'D', indoor: 'S' },
     skills: { ex: { name: 'Meaningless World', level: 2, cost: 5, desc: 'Fires 5 Explosive missile zones dealing sustained AoE DMG.' }, basic: { name: 'Hollow Shot', level: 1, desc: 'Periodically deals Explosive DMG.' }, enhanced: { name: 'Nihilism', level: 1, desc: 'Increases ATK.' }, sub: { name: 'Burden of Pain', level: 1, desc: 'Deals bonus DMG per debuff on target.' } },
     equipment: [{ category: 'Gloves', tier: 4, level: 40 }, { category: 'Hairpin', tier: 4, level: 40 }, { category: 'Watch', tier: 4, level: 40 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 }, bondGear: { unlocked: true, tier: 1, name: 'Teddy Bear Keychain' },
@@ -194,7 +194,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'misaki-swimsuit', name: 'Misaki', variant: 'Swimsuit', school: 'Arius', club: 'Arius Squad', weaponType: 'RL', weaponName: 'Stinger of Despair',
     squad: 'Special', role: 'Dealer', position: 'Back', attackType: 'Explosive', defenseType: 'Special', baseRarity: 3, currentStars: 3, level: 1, bondRank: 11,
-    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' }, stats: { hp: 2626, atk: 618, def: 62, healing: 2000 },
+    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
     skills: { ex: { name: 'Summer Barrage', level: 1, cost: 4, desc: 'Deals Explosive AoE DMG in a target area.' }, basic: { name: 'Quiet Wave', level: 1, desc: 'Periodically deals Explosive DMG.' }, enhanced: { name: 'Seaside Calm', level: 1, desc: 'Increases ATK.' }, sub: { name: 'Arius Resolve', level: 1, desc: 'Increases allies’ Explosive DMG.' } },
     equipment: [{ category: 'Hat', tier: 0, level: 0 }, { category: 'Bag', tier: 0, level: 0 }, { category: 'Watch', tier: 0, level: 0 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -203,7 +203,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'miyako', name: 'Miyako', school: 'SRT', club: 'RABBIT Squad', weaponType: 'SMG', weaponName: 'RABBIT-1',
     squad: 'Striker', role: 'Tank', position: 'Front', attackType: 'Piercing', defenseType: 'Heavy', baseRarity: 3, currentStars: 5, level: 60, bondRank: 26,
-    terrain: { urban: 'SS', outdoor: 'D', indoor: 'B' }, stats: { hp: 54533, atk: 1538, def: 109, healing: 4828 },
+    terrain: { urban: 'SS', outdoor: 'D', indoor: 'B' },
     skills: { ex: { name: 'Stun Drone', level: 1, cost: 3, desc: 'Deploys a drone dealing Piercing DMG and inflicting 5.1s Stun.' }, basic: { name: 'Claymore', level: 1, desc: 'Periodically lowers enemy ATK.' }, enhanced: { name: 'RABBIT-1 Discipline', level: 1, desc: 'Increases Evasion.' }, sub: { name: 'Tactical Shield', level: 1, desc: 'Reduces incoming DMG.' } },
     equipment: [{ category: 'Shoes', tier: 3, level: 30 }, { category: 'Badge', tier: 3, level: 30 }, { category: 'Charm', tier: 3, level: 30 }],
     ue: { unlocked: true, stars: 3, level: 1, maxLevel: 50 }, bondGear: { unlocked: true, tier: 1, name: 'RABBIT Tactical Radio' },
@@ -212,7 +212,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'miyako-swimsuit', name: 'Miyako', variant: 'Swimsuit', school: 'SRT', club: 'RABBIT Squad', weaponType: 'SMG', weaponName: 'RABBIT-1',
     squad: 'Striker', role: 'Tank', position: 'Front', attackType: 'Explosive', defenseType: 'Heavy', baseRarity: 3, currentStars: 3, level: 90, bondRank: 20,
-    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' }, stats: { hp: 82338, atk: 2615, def: 157, healing: 4797 },
+    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
     skills: { ex: { name: 'Tactical Dive', level: 5, cost: 2, desc: 'Deals Explosive DMG and sharply increases enemy CRIT DMG taken.' }, basic: { name: 'Beach Recon', level: 10, desc: 'Periodically lowers enemy CRIT RES.' }, enhanced: { name: 'Amphibious Training', level: 7, desc: 'Increases Evasion.' }, sub: { name: 'RABBIT Recon', level: 10, desc: 'Reduces incoming DMG while evading.' } },
     equipment: [{ category: 'Gloves', tier: 9, level: 65 }, { category: 'Badge', tier: 9, level: 65 }, { category: 'Charm', tier: 9, level: 65 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -221,7 +221,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'miyo', name: 'Miyo', school: 'Wildhunt', club: 'Wildhunt Academy of Arts', weaponType: 'SR', weaponName: 'Wildhunt Rifle',
     squad: 'Striker', role: 'Support', position: 'Back', attackType: 'Sonic', defenseType: 'Elastic', baseRarity: 3, currentStars: 3, level: 1, bondRank: 15,
-    terrain: { urban: 'S', outdoor: 'D', indoor: 'B' }, stats: { hp: 2335, atk: 564, def: 16, healing: 1381 },
+    terrain: { urban: 'S', outdoor: 'D', indoor: 'B' },
     skills: { ex: { name: 'Artistic Support', level: 1, cost: 3, desc: 'Provides Sonic support buffs to allies.' }, basic: { name: 'Fine Sketch', level: 1, desc: 'Periodically boosts ally stats.' }, enhanced: { name: 'Wildhunt Poise', level: 1, desc: 'Increases ATK.' }, sub: { name: 'Harmony Stroke', level: 1, desc: 'Enhances Sonic team damage.' } },
     equipment: [{ category: 'Gloves', tier: 0, level: 0 }, { category: 'Hairpin', tier: 0, level: 0 }, { category: 'Watch', tier: 0, level: 0 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -230,7 +230,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'miyu', name: 'Miyu', school: 'SRT', club: 'RABBIT Squad', weaponType: 'SR', weaponName: 'RABBIT-4',
     squad: 'Striker', role: 'Support', position: 'Back', attackType: 'Piercing', defenseType: 'Light', baseRarity: 3, currentStars: 3, level: 60, bondRank: 20,
-    terrain: { urban: 'S', outdoor: 'B', indoor: 'D' }, stats: { hp: 15362, atk: 4258, def: 75, healing: 3800 },
+    terrain: { urban: 'S', outdoor: 'B', indoor: 'D' },
     skills: { ex: { name: 'Weakness Detection', level: 1, cost: 3, desc: 'Marks 1 enemy so every ally hit triggers bonus Piercing DMG.' }, basic: { name: 'Hidden Sniper', level: 1, desc: 'Periodically deals Piercing DMG.' }, enhanced: { name: 'Zero Presence', level: 1, desc: 'Increases CRIT DMG.' }, sub: { name: 'Trash Can Camouflage', level: 1, desc: 'Boosts ATK when reloading.' } },
     equipment: [{ category: 'Gloves', tier: 3, level: 30 }, { category: 'Hairpin', tier: 3, level: 30 }, { category: 'Watch', tier: 3, level: 30 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 }, bondGear: { unlocked: true, tier: 1, name: 'Camouflage Leaf' },
@@ -239,7 +239,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'miyu-swimsuit', name: 'Miyu', variant: 'Swimsuit', school: 'SRT', club: 'RABBIT Squad', weaponType: 'SR', weaponName: 'RABBIT-4',
     squad: 'Special', role: 'Dealer', position: 'Back', attackType: 'Explosive', defenseType: 'Light', baseRarity: 1, currentStars: 5, level: 50, bondRank: 23,
-    terrain: { urban: 'C', outdoor: 'B', indoor: 'A' }, stats: { hp: 20183, atk: 2587, def: 358, healing: 4827 },
+    terrain: { urban: 'C', outdoor: 'B', indoor: 'A' },
     skills: { ex: { name: 'Seagull Strike!', level: 5, cost: 4, desc: 'Summons a flock of seagulls dealing wide Explosive AoE DMG.' }, basic: { name: 'Beach Hiding', level: 4, desc: 'Periodically deals Explosive DMG.' }, enhanced: { name: 'Seaside Sniper', level: 1, desc: 'Increases ATK.' }, sub: { name: 'Quiet Support', level: 1, desc: 'Increases all allies’ ATK.' } },
     equipment: [{ category: 'Hat', tier: 3, level: 30 }, { category: 'Hairpin', tier: 3, level: 30 }, { category: 'Watch', tier: 3, level: 30 }],
     ue: { unlocked: true, stars: 1, level: 1, maxLevel: 30 },
@@ -248,7 +248,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'moe', name: 'Moe', school: 'SRT', club: 'RABBIT Squad', weaponType: 'HG', weaponName: 'RABBIT-3',
     squad: 'Special', role: 'Dealer', position: 'Back', attackType: 'Piercing', defenseType: 'Light', baseRarity: 3, currentStars: 3, level: 1, bondRank: 19,
-    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' }, stats: { hp: 2901, atk: 306, def: 19, healing: 1912 },
+    terrain: { urban: 'D', outdoor: 'B', indoor: 'S' },
     skills: { ex: { name: 'Carpet Bombing!', level: 1, cost: 4, desc: 'Calls an airstrike dealing wide linear Piercing AoE DMG and Burn.' }, basic: { name: 'Explosive Passion', level: 1, desc: 'Periodically deals Piercing AoE DMG.' }, enhanced: { name: 'Pyromaniac', level: 1, desc: 'Increases ATK.' }, sub: { name: 'RABBIT-3 Firepower', level: 1, desc: 'Increases all allies’ ATK.' } },
     equipment: [{ category: 'Hat', tier: 0, level: 0 }, { category: 'Bag', tier: 0, level: 0 }, { category: 'Watch', tier: 0, level: 0 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -257,7 +257,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'momiji', name: 'Momiji', school: 'Red Winter', club: 'Knowledge Liberation Front', weaponType: 'RL', weaponName: 'Bookworm Launcher',
     squad: 'Striker', role: 'Dealer', position: 'Back', attackType: 'Sonic', defenseType: 'Heavy', baseRarity: 2, currentStars: 4, level: 60, bondRank: 22,
-    terrain: { urban: 'A', outdoor: 'A', indoor: 'D' }, stats: { hp: 14062, atk: 8566, def: 78, healing: 4027 },
+    terrain: { urban: 'A', outdoor: 'A', indoor: 'D' },
     skills: { ex: { name: 'Explosive Reading!', level: 1, cost: 4, desc: 'Fires a Sonic rocket dealing wide circular AoE DMG.' }, basic: { name: 'Book Recommendation', level: 1, desc: 'Periodically boosts own ATK.' }, enhanced: { name: 'Avid Reader', level: 1, desc: 'Increases ATK.' }, sub: { name: 'Forbidden Knowledge', level: 1, desc: 'Boosts ATK when reloading.' } },
     equipment: [{ category: 'Hat', tier: 1, level: 1 }, { category: 'Hairpin', tier: 1, level: 1 }, { category: 'Watch', tier: 1, level: 1 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -266,7 +266,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'momoi', name: 'Momoi', school: 'Millennium', club: 'Game Development Department', weaponType: 'AR', weaponName: 'Creative Spark',
     squad: 'Striker', role: 'Dealer', position: 'Middle', attackType: 'Piercing', defenseType: 'Light', baseRarity: 2, currentStars: 5, level: 90, bondRank: 31,
-    terrain: { urban: 'A', outdoor: 'A', indoor: 'B' }, stats: { hp: 55781, atk: 4961, def: 113, healing: 5507 },
+    terrain: { urban: 'A', outdoor: 'A', indoor: 'B' },
     skills: { ex: { name: 'Creative Pain', level: 5, cost: 3, desc: 'Deals wide fan-shaped Piercing AoE DMG for 3 cost (adds Burn with Midori).' }, basic: { name: 'Gamer’s Focus', level: 10, desc: 'Periodically boosts own CRIT.' }, enhanced: { name: 'Scenario Writer', level: 10, desc: 'Increases CRIT.' }, sub: { name: 'Sister’s Inspiration', level: 10, desc: 'Boosts Accuracy (enhanced with Midori).' } },
     equipment: [{ category: 'Shoes', tier: 9, level: 65 }, { category: 'Badge', tier: 9, level: 65 }, { category: 'Watch', tier: 8, level: 60 }],
     ue: { unlocked: true, stars: 4, level: 50, maxLevel: 60 }, bondGear: { unlocked: true, tier: 1, name: 'Retro Gamepad' },
@@ -275,7 +275,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'momoi-maid', name: 'Momoi', variant: 'Maid', school: 'Millennium', club: 'Game Development Department', weaponType: 'AR', weaponName: 'Creative Spark',
     squad: 'Striker', role: 'Dealer', position: 'Middle', attackType: 'Sonic', defenseType: 'Light', baseRarity: 3, currentStars: 3, level: 1, bondRank: 6,
-    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' }, stats: { hp: 3292, atk: 349, def: 19, healing: 1662 },
+    terrain: { urban: 'D', outdoor: 'S', indoor: 'B' },
     skills: { ex: { name: 'Maid Gamer Burst!', level: 1, cost: 4, desc: 'Deals rapid single-target Sonic DMG.' }, basic: { name: 'Speedrun Service', level: 1, desc: 'Periodically boosts own ATK.' }, enhanced: { name: 'Maid Spirit', level: 1, desc: 'Increases ATK.' }, sub: { name: 'Twin Teamwork', level: 1, desc: 'Boosts Sonic Effectiveness.' } },
     equipment: [{ category: 'Hat', tier: 0, level: 0 }, { category: 'Hairpin', tier: 0, level: 0 }, { category: 'Watch', tier: 0, level: 0 }],
     ue: { unlocked: false, stars: 1, level: 0, maxLevel: 30 },
@@ -284,7 +284,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mutsuki', name: 'Mutsuki', school: 'Gehenna', club: 'Problem Solver 68', weaponType: 'MG', weaponName: 'Trick or Treat',
     squad: 'Striker', role: 'Dealer', position: 'Back', attackType: 'Explosive', defenseType: 'Light', baseRarity: 2, currentStars: 5, level: 90, bondRank: 71,
-    terrain: { urban: 'A', outdoor: 'A', indoor: 'B' }, stats: { hp: 48876, atk: 5247, def: 441, healing: 5635 },
+    terrain: { urban: 'A', outdoor: 'A', indoor: 'B' },
     skills: { ex: { name: 'Explosive Aria', level: 5, cost: 4, desc: 'Drops 3 overlapping Explosive bombs dealing massive AoE DMG.' }, basic: { name: 'Explosive Trap', level: 10, desc: 'Every 20s, drops 3 proximity mines dealing huge Explosive DMG!' }, enhanced: { name: 'Let’s Have Fun!', level: 10, desc: 'Increases ATK.' }, sub: { name: 'Mischievous Smile', level: 10, desc: 'Chance on attack to boost Accuracy.' } },
     equipment: [{ category: 'Hat', tier: 10, level: 70 }, { category: 'Hairpin', tier: 10, level: 70 }, { category: 'Watch', tier: 10, level: 70 }],
     ue: { unlocked: true, stars: 4, level: 60, maxLevel: 60 },
@@ -293,7 +293,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mutsuki-dress', name: 'Mutsuki', variant: 'Dress', school: 'Gehenna', club: 'Problem Solver 68', weaponType: 'MG', weaponName: 'Trick or Treat',
     squad: 'Special', role: 'Dealer', position: 'Back', attackType: 'Mystic', defenseType: 'Heavy', baseRarity: 3, currentStars: 5, level: 90, bondRank: 21,
-    terrain: { urban: 'B', outdoor: 'S', indoor: 'D' }, stats: { hp: 38875, atk: 8294, def: 341, healing: 7685 },
+    terrain: { urban: 'B', outdoor: 'S', indoor: 'D' },
     skills: { ex: { name: 'Gala Fireworks', level: 5, cost: 4, desc: 'Unleashes dazzling Mystic AoE bursts across the stage.' }, basic: { name: 'Party Surprise', level: 10, desc: 'Periodically deals Mystic AoE DMG.' }, enhanced: { name: 'Evening Mischief', level: 10, desc: 'Increases ATK and CRIT DMG.' }, sub: { name: 'Grand Encore', level: 10, desc: 'Increases all allies’ Mystic Effectiveness.' } },
     equipment: [{ category: 'Hat', tier: 10, level: 70 }, { category: 'Hairpin', tier: 10, level: 70 }, { category: 'Watch', tier: 10, level: 70 }],
     ue: { unlocked: true, stars: 1, level: 30, maxLevel: 30 },
@@ -302,7 +302,7 @@ export const driveStudentsBatch4B: Student[] = [
   buildStudent({
     slug: 'mutsuki-new-year', name: 'Mutsuki', variant: 'New Year', pinned: true, isLimited: true, school: 'Gehenna', club: 'Problem Solver 68', weaponType: 'MG', weaponName: 'Trick or Treat',
     squad: 'Striker', role: 'Dealer', position: 'Back', attackType: 'Mystic', defenseType: 'Heavy', baseRarity: 3, currentStars: 5, level: 90, bondRank: 36,
-    terrain: { urban: 'D', outdoor: 'SS', indoor: 'B' }, stats: { hp: 57808, atk: 9675, def: 418, healing: 5939 },
+    terrain: { urban: 'D', outdoor: 'SS', indoor: 'B' },
     skills: { ex: { name: 'New Year’s Cataclysm', level: 5, cost: 2, desc: 'Deals wide arc-shaped Mystic AoE DMG for just 2 cost!' }, basic: { name: 'Festive Fireworks', level: 10, desc: 'Periodically fires Mystic fireworks in a line.' }, enhanced: { name: 'New Year Mischief', level: 10, desc: 'Increases ATK.' }, sub: { name: 'Little Devil’s Luck', level: 10, desc: 'Builds Little Devil stacks for huge CRIT bonus.' } },
     equipment: [{ category: 'Gloves', tier: 10, level: 70 }, { category: 'Hairpin', tier: 9, level: 65 }, { category: 'Watch', tier: 9, level: 65 }],
     ue: { unlocked: true, stars: 3, level: 50, maxLevel: 50 },
