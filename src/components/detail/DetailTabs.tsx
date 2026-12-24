@@ -17,14 +17,12 @@ interface DetailTabsProps {
   student: Student;
   activeTab: DetailTabKey;
   onSelectTab: (tab: DetailTabKey) => void;
-  onOpenDetailedStats: () => void;
 }
 
 export function DetailTabs({
   student,
   activeTab,
   onSelectTab,
-  onOpenDetailedStats,
 }: DetailTabsProps) {
   return (
     <div
@@ -69,7 +67,6 @@ export function DetailTabs({
         {activeTab === 'basic' && (
           <BasicInfoTab
             student={student}
-            onOpenDetailedStats={onOpenDetailedStats}
             onSelectTab={onSelectTab}
           />
         )}

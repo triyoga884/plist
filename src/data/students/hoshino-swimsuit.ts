@@ -25,21 +25,6 @@ export const hoshinoSwimsuit: Student = {
     avatar: '/images/students/hoshino-swimsuit/avatar.svg',
     portrait: '/images/students/hoshino-swimsuit/portrait.svg',
   },
-  stats: {
-    hp: 68420,
-    atk: 4920,
-    def: 1580,
-    healing: 5410,
-    accuracy: 712,
-    evasion: 618,
-    crit: 224,
-    critDmg: 20000,
-    stability: 1412,
-    range: 450,
-    costRecovery: 700,
-    ccPower: 100,
-    ccResistance: 100,
-  },
   skills: {
     ex: {
       name: 'Hot Beach',

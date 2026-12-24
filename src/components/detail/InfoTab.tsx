@@ -7,22 +7,7 @@ interface InfoTabProps {
 }
 
 export function InfoTab({ student }: InfoTabProps) {
-  const { stats, terrain, skills, equipment, uniqueWeapon, bondGear } = student;
-
-  const statRows: Array<{ label: string; value: string }> = [
-    { label: 'Max HP', value: stats.hp.toLocaleString() },
-    { label: 'ATK', value: stats.atk.toLocaleString() },
-    { label: 'DEF', value: stats.def.toLocaleString() },
-    { label: 'Healing', value: stats.healing.toLocaleString() },
-    { label: 'Accuracy', value: stats.accuracy.toLocaleString() },
-    { label: 'Evasion', value: stats.evasion.toLocaleString() },
-    { label: 'CRIT', value: stats.crit.toLocaleString() },
-    { label: 'CRIT DMG', value: `${(stats.critDmg / 100).toFixed(0)}%` },
-    { label: 'Stability', value: stats.stability.toLocaleString() },
-    { label: 'Attack Range', value: stats.range.toLocaleString() },
-    { label: 'Cost Recovery', value: stats.costRecovery.toLocaleString() },
-    { label: 'CC Power / Res', value: `${stats.ccPower} / ${stats.ccResistance}` },
-  ];
+  const { terrain, skills, equipment, uniqueWeapon, bondGear } = student;
 
   const skillSummary = `${skills.ex.level} / ${skills.basic.level} / ${skills.enhanced.level} / ${skills.sub.level}`;
   const gearSummary = equipment.map((g) => (g.tier > 0 ? `T${g.tier}` : '-')).join(' / ');
@@ -102,26 +87,6 @@ export function InfoTab({ student }: InfoTabProps) {
           <div className="mt-0.5 text-sm font-black text-[#1B2B44]">
             {bondGear?.unlocked ? `Tier ${bondGear.tier}` : 'None'}
           </div>
-        </div>
-      </div>
-
-      {/* Detailed Stats Grid */}
-      <div>
-        <h2 className="mb-2.5 text-xs font-black tracking-wider text-[#5A6F8E] uppercase">
-          Detailed Combat Stats
-        </h2>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {statRows.map((row) => (
-            <div
-              key={row.label}
-              className="flex items-center justify-between rounded-lg border border-[#DCE5F0] bg-white px-3.5 py-2"
-            >
-              <span className="text-xs font-bold text-[#5A6F8E]">{row.label}</span>
-              <span className="font-mono text-sm font-black text-[#1B2B44]">
-                {row.value}
-              </span>
-            </div>
-          ))}
         </div>
       </div>
     </div>

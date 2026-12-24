@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { ThemeToggle } from '../components/common/ThemeToggle';
 import { CharacterStage } from '../components/detail/CharacterStage';
-import { DetailedStatsModal } from '../components/detail/DetailedStatsModal';
 import { DetailTabs, type DetailTabKey } from '../components/detail/DetailTabs';
 import { senseiProfile } from '../data/profile';
 import { getStudentBySlug, students } from '../data/students';
@@ -19,7 +18,6 @@ export function StudentDetailPage() {
   const state = (location.state as LocationState | null) ?? null;
 
   const [activeTab, setActiveTab] = useState<DetailTabKey>('basic');
-  const [statsModalOpen, setStatsModalOpen] = useState(false);
   const [cleanView, setCleanView] = useState(false);
 
   const student = getStudentBySlug(slug);
@@ -34,13 +32,11 @@ export function StudentDetailPage() {
 
   useEffect(() => {
     setActiveTab('basic');
-    setStatsModalOpen(false);
     setCleanView(false);
   }, [slug]);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (statsModalOpen) return;
       if (e.key === 'Escape') {
         navigate(backUrl);
       } else if (e.key === 'ArrowLeft' && prevStudent) {
@@ -51,7 +47,7 @@ export function StudentDetailPage() {
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [backUrl, navigate, nextStudent, prevStudent, state, statsModalOpen]);
+  }, [backUrl, navigate, nextStudent, prevStudent, state]);
 
   if (!student) {
     return (
@@ -159,7 +155,6 @@ export function StudentDetailPage() {
             cleanView={cleanView}
             onToggleCleanView={() => setCleanView((prev) => !prev)}
             onSelectTab={setActiveTab}
-            onOpenDetailedStats={() => setStatsModalOpen(true)}
           />
         </div>
 
@@ -168,17 +163,9 @@ export function StudentDetailPage() {
             student={student}
             activeTab={activeTab}
             onSelectTab={setActiveTab}
-            onOpenDetailedStats={() => setStatsModalOpen(true)}
           />
         </div>
       </main>
-
-      {/* Detailed Stats Modal */}
-      <DetailedStatsModal
-        student={student}
-        open={statsModalOpen}
-        onClose={() => setStatsModalOpen(false)}
-      />
     </div>
   );
 }

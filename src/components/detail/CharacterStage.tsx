@@ -8,7 +8,6 @@ import {
   Mountain,
   Pin,
   Shield,
-  SlidersHorizontal,
   Sparkles,
   Star,
   Sword,
@@ -22,7 +21,6 @@ interface CharacterStageProps {
   cleanView: boolean;
   onToggleCleanView: () => void;
   onSelectTab: (tab: DetailTabKey) => void;
-  onOpenDetailedStats: () => void;
 }
 
 const ATTACK_PILL_BG: Record<AttackType, string> = {
@@ -45,7 +43,6 @@ export function CharacterStage({
   cleanView,
   onToggleCleanView,
   onSelectTab,
-  onOpenDetailedStats,
 }: CharacterStageProps) {
   const isMaxLevel = student.level >= (student.maxLevel ?? 90);
 
@@ -236,15 +233,6 @@ export function CharacterStage({
               className="flex h-11 w-11 -skew-x-6 cursor-pointer items-center justify-center rounded-md border border-[var(--border-default)] bg-[var(--surface-card)]/95 text-[var(--text-primary)] shadow-md transition-colors hover:bg-[var(--surface-subtle)] hover:text-[var(--brand-cyan)]"
             >
               <BookOpen className="h-5 w-5 skew-x-6" aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              onClick={onOpenDetailedStats}
-              aria-label="Open Detailed Combat Stats"
-              title="Detailed Stats"
-              className="flex h-11 w-11 -skew-x-6 cursor-pointer items-center justify-center rounded-md border border-[var(--border-default)] bg-[var(--surface-card)]/95 text-[var(--text-primary)] shadow-md transition-colors hover:bg-[var(--surface-subtle)] hover:text-[var(--brand-cyan)]"
-            >
-              <SlidersHorizontal className="h-5 w-5 skew-x-6" aria-hidden="true" />
             </button>
           </div>
         </div>

@@ -3,7 +3,6 @@ import {
   Crosshair,
   Flame,
   Lock,
-  Search,
   Shield,
   Sparkles,
   Star,
@@ -15,7 +14,6 @@ import type { DetailTabKey } from './DetailTabs';
 
 interface BasicInfoTabProps {
   student: Student;
-  onOpenDetailedStats: () => void;
   onSelectTab: (tab: DetailTabKey) => void;
 }
 
@@ -28,10 +26,9 @@ const HEX_COLOR: Record<AttackType, string> = {
 
 export function BasicInfoTab({
   student,
-  onOpenDetailedStats,
   onSelectTab,
 }: BasicInfoTabProps) {
-  const { stats, skills, equipment, uniqueWeapon, bondGear } = student;
+  const { skills, equipment, uniqueWeapon, bondGear } = student;
 
   const skillItems = [
     { key: 'EX Skill', skill: skills.ex, isEx: true, Icon: Sparkles },
@@ -42,68 +39,7 @@ export function BasicInfoTab({
 
   return (
     <div className="space-y-3.5">
-      {/* SECTION 1: STATS */}
-      <section className="rounded-xl border border-[var(--border-default)] bg-[var(--surface-card)] p-2.5 shadow-2xs">
-        {/* Navy Stats Header Bar */}
-        <div className="flex items-center justify-between -skew-x-6 rounded-sm bg-[var(--surface-navy)] px-3 py-1.5 text-white">
-          <span className="skew-x-6 text-sm font-extrabold tracking-wide">Stats</span>
-          <button
-            type="button"
-            onClick={onOpenDetailedStats}
-            className="inline-flex cursor-pointer items-center gap-1.5 rounded-xs bg-[var(--surface-card)] px-3 py-0.5 text-xs font-extrabold text-[var(--text-primary)] shadow-2xs transition-colors hover:bg-[var(--surface-subtle)]"
-          >
-            <Search className="h-3.5 w-3.5 skew-x-6 text-[var(--brand-cyan)]" aria-hidden="true" />
-            <span className="skew-x-6">Details</span>
-          </button>
-        </div>
-
-        {/* 2x2 Summary Stats + Right Badge */}
-        <div className="mt-2.5 grid grid-cols-1 gap-2.5 sm:grid-cols-12">
-          <div className="grid grid-cols-2 gap-x-4 gap-y-2 px-2 py-1 sm:col-span-9">
-            <div className="flex items-baseline justify-between border-b border-[var(--border-default)] pb-1.5">
-              <span className="text-xs font-bold text-[var(--text-secondary)]">Max HP</span>
-              <span className="font-mono text-base font-extrabold text-[var(--text-primary)]">
-                {stats.hp.toLocaleString()}
-              </span>
-            </div>
-            <div className="flex items-baseline justify-between border-b border-[var(--border-default)] pb-1.5">
-              <span className="text-xs font-bold text-[var(--text-secondary)]">ATK</span>
-              <span className="font-mono text-base font-extrabold text-[var(--text-primary)]">
-                {stats.atk.toLocaleString()}
-              </span>
-            </div>
-            <div className="flex items-baseline justify-between pt-0.5">
-              <span className="text-xs font-bold text-[var(--text-secondary)]">DEF</span>
-              <span className="font-mono text-base font-extrabold text-[var(--text-primary)]">
-                {stats.def.toLocaleString()}
-              </span>
-            </div>
-            <div className="flex items-baseline justify-between pt-0.5">
-              <span className="text-xs font-bold text-[var(--text-secondary)]">Healing</span>
-              <span className="font-mono text-base font-extrabold text-[var(--text-primary)]">
-                {stats.healing.toLocaleString()}
-              </span>
-            </div>
-          </div>
-
-          <div className="flex items-stretch sm:col-span-3">
-            <button
-              type="button"
-              onClick={onOpenDetailedStats}
-              className="flex w-full -skew-x-6 cursor-pointer flex-col items-center justify-center rounded-md bg-[var(--ba-teal-800)] px-3 py-2 text-center text-white shadow-xs transition-opacity hover:opacity-92"
-            >
-              <span className="skew-x-6 text-[11px] font-extrabold leading-tight">
-                Full Stats
-              </span>
-              <span className="skew-x-6 mt-0.5 text-[10px] font-semibold text-[#A5E0F5]">
-                13 Attributes
-              </span>
-            </button>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 2: 4-SKILL ROW */}
+      {/* SECTION 1: 4-SKILL ROW */}
       <section className="grid grid-cols-2 gap-2 sm:grid-cols-12">
         <div className="col-span-2 grid grid-cols-2 gap-2 sm:col-span-9 sm:grid-cols-4">
           {skillItems.map(({ key, skill, isEx, Icon }) => {

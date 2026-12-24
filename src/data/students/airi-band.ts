@@ -28,21 +28,6 @@ export const airiBand: Student = {
     avatar: '/images/students/airi-band/avatar.png',
     portrait: '/images/students/airi-band/portrait.png',
   },
-  stats: {
-    hp: 40283,
-    atk: 5361,
-    def: 121,
-    healing: 5156,
-    accuracy: 112,
-    evasion: 1124,
-    crit: 248,
-    critDmg: 20000,
-    stability: 1384,
-    range: 450,
-    costRecovery: 700,
-    ccPower: 100,
-    ccResistance: 100,
-  },
   skills: {
     ex: {
       name: 'Keyboard Solo of Mint',
