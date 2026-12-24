@@ -3,6 +3,8 @@ import { airiBand } from './airi-band';
 import { driveStudents } from './drive-roster';
 import { driveStudentsBatch2 } from './drive-roster-batch2';
 import { driveStudentsBatch3 } from './drive-roster-batch3';
+import { driveStudentsBatch4A } from './drive-roster-batch4a';
+import { driveStudentsBatch4B } from './drive-roster-batch4b';
 
 /**
  * Master static roster list (Zero API / Zero Database).
@@ -15,6 +17,8 @@ export const students: Student[] = [
   ...driveStudents,
   ...driveStudentsBatch2,
   ...driveStudentsBatch3,
+  ...driveStudentsBatch4A,
+  ...driveStudentsBatch4B,
 ];
 
 export function getStudentBySlug(slug: string): Student | undefined {
