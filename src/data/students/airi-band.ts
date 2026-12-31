@@ -4,6 +4,7 @@ export const airiBand: Student = {
   slug: 'airi-band',
   name: 'Airi',
   variant: 'Band',
+  owned: true,
   pinned: true,
   isLimited: false,
   school: 'Trinity',

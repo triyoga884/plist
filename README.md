@@ -1,8 +1,8 @@
 # SCHALE Roster — Blue Archive Student Showcase
 
 ![Server](https://img.shields.io/badge/Server-Blue%20Archive%20EN%20(Global)-128AFA?style=flat-square)
-![Students Recorded](https://img.shields.io/badge/Students%20Recorded-150%20%2F%20286%20(52.4%25)-2B3E5A?style=flat-square)
-![Limited Recorded](https://img.shields.io/badge/Limited%20Recorded-29%20%2F%2061%20(47.5%25)-EC4899?style=flat-square)
+![Students Recorded](https://img.shields.io/badge/Students%20Owned-232%20%2F%20272%20(85.3%25)-2B3E5A?style=flat-square)
+![Limited Recorded](https://img.shields.io/badge/Limited%20Owned-44%20%2F%2058%20(75.9%25)-EC4899?style=flat-square)
 
 A static, client-side **Blue Archive Global (`BA EN`)** student roster and showcase web application built with React, TypeScript, Vite, and Tailwind CSS. Designed with zero backend API or database dependencies—all student entries, JSON exports, and official artwork live directly in the repository.
 
@@ -10,14 +10,14 @@ A static, client-side **Blue Archive Global (`BA EN`)** student roster and showc
 
 ## Roster Progress (`BA EN`)
 
-| Metric | Recorded | Wiki Total (EN/JP) | Progress |
+| Metric | Owned | BA EN Total | Progress |
 | :--- | :---: | :---: | :---: |
-| **All Students** | **150** | 286 | `52.4%` |
-| **Limited Students** *(Unique + Anniversary Fest)* | **29** | 61 *(45 Unique + 16 Fest)* | `47.5%` |
+| **All Students** | **232** *(+40 unowned)* | 272 | `85.3%` |
+| **Limited Students** *(Unique + Anniversary Fest)* | **44** *(+14 unowned)* | 58 | `75.9%` |
 
 - **Region / Server:** Blue Archive Global (**BA EN**)
-- **Current Range:** `Airi (Band)` → `Mutsuki (New Year)`
-- **Latest Student Recorded:** **Mutsuki (New Year)** *(Next batch: letter **N** onward)*
+- **Roster Coverage:** Complete BA EN roster (`232` owned + `40` unowned = `272` total)
+- **Latest Owned Student Added:** **Airi**
 
 ---
 

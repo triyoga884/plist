@@ -8,7 +8,7 @@ import type {
   SchoolName,
   SquadType,
 } from '../../types/student';
-import type { RosterFilters, SortField } from '../../hooks/useStudentFilters';
+import type { OwnershipFilter, RosterFilters, SortField } from '../../hooks/useStudentFilters';
 
 const SQUADS: SquadType[] = ['Striker', 'Special'];
 const ATTACKS: AttackType[] = ['Explosive', 'Piercing', 'Mystic', 'Sonic'];
@@ -53,6 +53,7 @@ interface FilterBarProps {
   filters: RosterFilters;
   activeFilterCount: number;
   onSearchChange: (val: string) => void;
+  onOwnershipChange: (val: OwnershipFilter) => void;
   onToggleMulti: (key: string, current: string[], item: string) => void;
   onToggleUeOnly: () => void;
   onToggleLimitedOnly: () => void;
@@ -65,6 +66,7 @@ export function FilterBar({
   filters,
   activeFilterCount,
   onSearchChange,
+  onOwnershipChange,
   onToggleMulti,
   onToggleUeOnly,
   onToggleLimitedOnly,
@@ -316,6 +318,32 @@ export function FilterBar({
                 >
                   <Sparkles className="h-3 w-3" aria-hidden="true" />
                   Limited
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    onOwnershipChange(filters.ownership === 'owned' ? 'all' : 'owned')
+                  }
+                  className={`${chipBase} ${
+                    filters.ownership === 'owned'
+                      ? 'border-emerald-600 bg-emerald-600 text-white'
+                      : chipIdle
+                  }`}
+                >
+                  Owned
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    onOwnershipChange(filters.ownership === 'unowned' ? 'all' : 'unowned')
+                  }
+                  className={`${chipBase} ${
+                    filters.ownership === 'unowned'
+                      ? 'border-slate-600 bg-slate-600 text-white'
+                      : chipIdle
+                  }`}
+                >
+                  Unowned
                 </button>
               </div>
             </div>
