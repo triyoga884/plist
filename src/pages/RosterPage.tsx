@@ -11,6 +11,7 @@ export function RosterPage() {
     filteredStudents,
     activeFilterCount,
     setSearch,
+    setOwnership,
     toggleMultiValue,
     toggleUeOnly,
     toggleLimitedOnly,
@@ -32,6 +33,7 @@ export function RosterPage() {
           filters={filters}
           activeFilterCount={activeFilterCount}
           onSearchChange={setSearch}
+          onOwnershipChange={setOwnership}
           onToggleMulti={toggleMultiValue}
           onToggleUeOnly={toggleUeOnly}
           onToggleLimitedOnly={toggleLimitedOnly}

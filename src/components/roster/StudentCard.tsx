@@ -1,4 +1,4 @@
-import { Heart, Pin, Sparkles } from 'lucide-react';
+import { Heart, Lock, Pin, Sparkles } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import type { Student } from '../../types/student';
 import { StarDisplay } from '../common/StarDisplay';
@@ -14,6 +14,7 @@ function formatSkillLevel(level: number, maxLevel: number) {
 
 export function StudentCard({ student }: StudentCardProps) {
   const location = useLocation();
+  const isOwned = student.owned !== false;
   const skillSummary = [
     formatSkillLevel(student.skills.ex.level, student.skills.ex.maxLevel),
     formatSkillLevel(student.skills.basic.level, student.skills.basic.maxLevel),
@@ -27,7 +28,7 @@ export function StudentCard({ student }: StudentCardProps) {
       state={{ fromSearch: location.search }}
       className={`group relative flex flex-col overflow-hidden rounded-xl border border-[var(--border-default)] bg-[var(--surface-card)] shadow-xs transition-all duration-150 hover:border-[var(--brand-cyan)] hover:shadow-lg ${
         student.isLimited ? 'ba-limited-card' : ''
-      }`}
+      } ${!isOwned ? 'opacity-80 hover:opacity-100' : ''}`}
     >
       {/* Portrait Area */}
       <div
@@ -39,7 +40,9 @@ export function StudentCard({ student }: StudentCardProps) {
           src={student.assets.avatar}
           alt={`${student.name}${student.variant ? ` (${student.variant})` : ''}`}
           loading="lazy"
-          className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+          className={`h-full w-full object-cover object-top transition-all duration-300 group-hover:scale-105 ${
+            !isOwned ? 'grayscale group-hover:grayscale-0' : ''
+          }`}
         />
 
         {/* Top-left Squad & Level */}
@@ -53,9 +56,16 @@ export function StudentCard({ student }: StudentCardProps) {
           >
             <span className="inline-block skew-x-12">{student.squad}</span>
           </span>
-          <span className="rounded bg-[var(--ba-navy-900)]/85 px-1.5 py-0.5 font-mono text-[11px] font-extrabold text-white backdrop-blur-xs">
-            Lv.{student.level}
-          </span>
+          {isOwned ? (
+            <span className="rounded bg-[var(--ba-navy-900)]/85 px-1.5 py-0.5 font-mono text-[11px] font-extrabold text-white backdrop-blur-xs">
+              Lv.{student.level}
+            </span>
+          ) : (
+            <span className="inline-flex items-center gap-0.5 rounded bg-slate-800/90 px-1.5 py-0.5 text-[10px] font-black tracking-wide text-slate-200 uppercase backdrop-blur-xs">
+              <Lock className="h-2.5 w-2.5" aria-hidden="true" />
+              Unowned
+            </span>
+          )}
           {student.isLimited && (
             <span className="ba-limited-badge inline-flex -skew-x-12 items-center gap-0.5 rounded-xs px-1.5 py-0.5 text-[9px] font-black tracking-wider text-white uppercase">
               <span className="inline-flex skew-x-12 items-center gap-0.5">
@@ -101,13 +111,15 @@ export function StudentCard({ student }: StudentCardProps) {
               </div>
             )}
           </div>
-          <span className="ml-1 inline-flex shrink-0 items-center gap-0.5 rounded bg-white/18 px-1.5 py-0.5 text-[10px] font-bold backdrop-blur-xs">
-            <Heart
-              className="h-2.5 w-2.5 fill-[var(--ba-pink-400)] text-[var(--ba-pink-400)]"
-              aria-hidden="true"
-            />
-            {student.bondRank}
-          </span>
+          {isOwned && (
+            <span className="ml-1 inline-flex shrink-0 items-center gap-0.5 rounded bg-white/18 px-1.5 py-0.5 text-[10px] font-bold backdrop-blur-xs">
+              <Heart
+                className="h-2.5 w-2.5 fill-[var(--ba-pink-400)] text-[var(--ba-pink-400)]"
+                aria-hidden="true"
+              />
+              {student.bondRank}
+            </span>
+          )}
         </div>
       </div>
 
@@ -127,7 +139,7 @@ export function StudentCard({ student }: StudentCardProps) {
         <div className="flex items-center justify-between text-[11px] font-bold text-[var(--text-secondary)]">
           <span className="truncate">{student.school}</span>
           <span className="rounded bg-[var(--surface-canvas)] px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-[var(--surface-navy)]">
-            {skillSummary}
+            {isOwned ? skillSummary : 'UNOWNED'}
           </span>
         </div>
       </div>

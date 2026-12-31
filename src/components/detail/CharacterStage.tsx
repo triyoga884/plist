@@ -4,6 +4,7 @@ import {
   Crosshair,
   Heart,
   Home,
+  Lock,
   Maximize2,
   Mountain,
   Pin,
@@ -44,6 +45,7 @@ export function CharacterStage({
   onToggleCleanView,
   onSelectTab,
 }: CharacterStageProps) {
+  const isOwned = student.owned !== false;
   const isMaxLevel = student.level >= (student.maxLevel ?? 90);
 
   return (
@@ -53,7 +55,9 @@ export function CharacterStage({
         <img
           src={student.assets.portrait}
           alt={`${student.name}${student.variant ? ` (${student.variant})` : ''}`}
-          className="max-h-[470px] w-auto object-contain drop-shadow-[0_14px_24px_rgba(15,23,42,0.35)] lg:max-h-[560px]"
+          className={`max-h-[470px] w-auto object-contain drop-shadow-[0_14px_24px_rgba(15,23,42,0.35)] lg:max-h-[560px] ${
+            !isOwned ? 'grayscale-[45%] opacity-90' : ''
+          }`}
         />
       </div>
 
@@ -63,9 +67,17 @@ export function CharacterStage({
           cleanView ? 'pointer-events-none opacity-0' : 'opacity-100'
         }`}
       >
-        {/* Pinned & Limited Badges */}
-        {(student.pinned || student.isLimited) && (
+        {/* Pinned, Limited & Unowned Badges */}
+        {(student.pinned || student.isLimited || !isOwned) && (
           <div className="flex flex-wrap items-center gap-1.5">
+            {!isOwned && (
+              <div className="inline-flex -skew-x-12 items-center gap-1 rounded-xs bg-slate-800/90 px-2.5 py-0.5 text-[11px] font-black tracking-wider text-slate-200 uppercase shadow-xs">
+                <span className="inline-flex skew-x-12 items-center gap-1">
+                  <Lock className="h-3 w-3" aria-hidden="true" />
+                  <span>Unowned</span>
+                </span>
+              </div>
+            )}
             {student.pinned && (
               <div className="inline-flex items-center gap-1 rounded-full bg-[var(--ba-navy-900)]/55 px-2.5 py-0.5 text-[11px] font-bold text-white backdrop-blur-xs">
                 <Pin className="h-3 w-3" aria-hidden="true" />
@@ -142,9 +154,11 @@ export function CharacterStage({
           {/* Level + MAX + Yellow XP Progress Bar */}
           <div className="mt-1.5 skew-x-6">
             <div className="flex items-baseline justify-between font-mono text-xs font-extrabold">
-              <span className="italic text-white">Lv.{student.level}</span>
+              <span className="italic text-white">
+                {isOwned ? `Lv.${student.level}` : 'UNOWNED'}
+              </span>
               <span className="italic text-[#D6E6F9]">
-                {isMaxLevel ? 'MAX' : `/ ${student.maxLevel ?? 90}`}
+                {!isOwned ? 'Not Recruited' : isMaxLevel ? 'MAX' : `/ ${student.maxLevel ?? 90}`}
               </span>
             </div>
             <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-white/20">

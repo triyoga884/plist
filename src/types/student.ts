@@ -83,6 +83,7 @@ export interface Student {
   slug: string;
   name: string;
   variant?: string;
+  owned?: boolean;
   pinned?: boolean;
   isLimited?: boolean;
   school: SchoolName;

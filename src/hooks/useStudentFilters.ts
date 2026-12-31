@@ -12,9 +12,11 @@ import type {
 
 export type SortField = 'default' | 'name' | 'level' | 'stars' | 'bond' | 'school';
 export type SortDirection = 'asc' | 'desc';
+export type OwnershipFilter = 'all' | 'owned' | 'unowned';
 
 export interface RosterFilters {
   search: string;
+  ownership: OwnershipFilter;
   squads: SquadType[];
   attacks: AttackType[];
   defenses: DefenseType[];
@@ -50,6 +52,7 @@ export function useStudentFilters(allStudents: Student[]) {
   const filters: RosterFilters = useMemo(
     () => ({
       search: searchParams.get('q') ?? '',
+      ownership: (searchParams.get('own') as OwnershipFilter) || 'all',
       squads: parseList<SquadType>(searchParams.get('squad')),
       attacks: parseList<AttackType>(searchParams.get('atk')),
       defenses: parseList<DefenseType>(searchParams.get('def')),
@@ -82,6 +85,8 @@ export function useStudentFilters(allStudents: Student[]) {
   };
 
   const setSearch = (value: string) => updateParam('q', value.trim() ? value : null);
+  const setOwnership = (value: OwnershipFilter) =>
+    updateParam('own', value === 'all' ? null : value);
   const toggleUeOnly = () => updateParam('ue', filters.ueOnly ? null : '1');
   const toggleLimitedOnly = () =>
     updateParam('limited', filters.limitedOnly ? null : '1');
@@ -94,6 +99,7 @@ export function useStudentFilters(allStudents: Student[]) {
 
   const activeFilterCount =
     (filters.search ? 1 : 0) +
+    (filters.ownership !== 'all' ? 1 : 0) +
     filters.squads.length +
     filters.attacks.length +
     filters.defenses.length +
@@ -148,6 +154,13 @@ export function useStudentFilters(allStudents: Student[]) {
       if (filters.limitedOnly && !student.isLimited) {
         return false;
       }
+      const isOwned = student.owned !== false;
+      if (filters.ownership === 'owned' && !isOwned) {
+        return false;
+      }
+      if (filters.ownership === 'unowned' && isOwned) {
+        return false;
+      }
 
       return true;
     });
@@ -183,6 +196,7 @@ export function useStudentFilters(allStudents: Student[]) {
     filteredStudents,
     activeFilterCount,
     setSearch,
+    setOwnership,
     toggleMultiValue,
     toggleUeOnly,
     toggleLimitedOnly,

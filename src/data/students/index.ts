@@ -7,6 +7,7 @@ import { driveStudentsBatch4A } from './drive-roster-batch4a';
 import { driveStudentsBatch4B } from './drive-roster-batch4b';
 import { driveStudentsBatch5A } from './drive-roster-batch5a';
 import { driveStudentsBatch5B } from './drive-roster-batch5b';
+import { airiStudent, unownedStudents } from './unowned-roster';
 
 /**
  * Master static roster list (Zero API / Zero Database).
@@ -15,6 +16,7 @@ import { driveStudentsBatch5B } from './drive-roster-batch5b';
  * 2. Include it in the `students` array below
  */
 export const students: Student[] = [
+  airiStudent,
   airiBand,
   ...driveStudents,
   ...driveStudentsBatch2,
@@ -23,6 +25,7 @@ export const students: Student[] = [
   ...driveStudentsBatch4B,
   ...driveStudentsBatch5A,
   ...driveStudentsBatch5B,
+  ...unownedStudents,
 ];
 
 export function getStudentBySlug(slug: string): Student | undefined {

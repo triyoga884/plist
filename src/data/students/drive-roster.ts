@@ -13,6 +13,7 @@ export interface RawStudentInput {
   slug: string;
   name: string;
   variant?: string;
+  owned?: boolean;
   pinned?: boolean;
   isLimited?: boolean;
   school: SchoolName;
@@ -68,6 +69,7 @@ export function buildStudent(input: RawStudentInput): Student {
     slug: input.slug,
     name: input.name,
     variant: input.variant,
+    owned: input.owned ?? true,
     pinned: input.pinned ?? false,
     isLimited: input.isLimited ?? false,
     school: input.school,
