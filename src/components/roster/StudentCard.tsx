@@ -15,12 +15,12 @@ function formatSkillLevel(level: number, maxLevel: number) {
 export function StudentCard({ student }: StudentCardProps) {
   const location = useLocation();
   const isOwned = student.owned !== false;
-  const skillSummary = [
-    formatSkillLevel(student.skills.ex.level, student.skills.ex.maxLevel),
-    formatSkillLevel(student.skills.basic.level, student.skills.basic.maxLevel),
-    formatSkillLevel(student.skills.enhanced.level, student.skills.enhanced.maxLevel),
-    formatSkillLevel(student.skills.sub.level, student.skills.sub.maxLevel),
-  ].join('/');
+  const skillSlots = [
+    { label: 'EX', value: formatSkillLevel(student.skills.ex.level, student.skills.ex.maxLevel) },
+    { label: 'B', value: formatSkillLevel(student.skills.basic.level, student.skills.basic.maxLevel) },
+    { label: 'E', value: formatSkillLevel(student.skills.enhanced.level, student.skills.enhanced.maxLevel) },
+    { label: 'S', value: formatSkillLevel(student.skills.sub.level, student.skills.sub.maxLevel) },
+  ];
 
   return (
     <Link
@@ -138,9 +138,47 @@ export function StudentCard({ student }: StudentCardProps) {
         </div>
         <div className="flex items-center justify-between text-[11px] font-bold text-[var(--text-secondary)]">
           <span className="truncate">{student.school}</span>
-          <span className="rounded bg-[var(--surface-canvas)] px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-[var(--surface-navy)]">
-            {isOwned ? skillSummary : 'UNOWNED'}
-          </span>
+          {!isOwned ? (
+            <span className="text-[10px] font-black uppercase text-[var(--text-secondary)]">
+              UNOWNED
+            </span>
+          ) : student.uniqueWeapon.unlocked ? (
+            <span className="text-[10px] font-black uppercase tracking-wider text-sky-500">
+              UE ★{student.uniqueWeapon.stars}
+            </span>
+          ) : (
+            <span className="text-[10px] font-bold text-[var(--text-secondary)]/75">
+              {student.currentStars}★
+            </span>
+          )}
+        </div>
+        <div
+          className={`grid grid-cols-4 gap-1 pt-0.5 ${!isOwned ? 'opacity-45' : ''}`}
+          title={
+            isOwned
+              ? `Skills: ${skillSlots.map((s) => `${s.label} ${s.value}`).join(' / ')}`
+              : 'Unowned'
+          }
+        >
+          {skillSlots.map((slot) => {
+            const isMax = isOwned && slot.value === 'M';
+            return (
+              <div key={slot.label} className="flex flex-col items-center">
+                <div
+                  className={`ba-hex flex h-6 w-6 items-center justify-center font-mono text-[11px] font-black shadow-xs ${
+                    isOwned
+                      ? `${ATTACK_DOT_COLORS[student.attackType]} ${isMax ? 'text-amber-200' : 'text-white'}`
+                      : 'bg-slate-600 text-slate-200'
+                  }`}
+                >
+                  {isOwned ? slot.value : '-'}
+                </div>
+                <span className="mt-0.5 text-[9px] font-bold leading-none text-[var(--text-secondary)]">
+                  {slot.label}
+                </span>
+              </div>
+            );
+          })}
         </div>
       </div>
     </Link>
